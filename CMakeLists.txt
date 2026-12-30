@@ -13,7 +13,7 @@ include("${VITASDK}/share/vita.cmake" REQUIRED)
 
 set(VITA_APP_NAME "Extreme Tux Racer")
 set(VITA_TITLEID "ETRV00001")
-set(VITA_VERSION "01.00")
+set(VITA_VERSION "01.01")
 
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(DEPS REQUIRED sdl2 SDL2_image SDL2_mixer freetype2)

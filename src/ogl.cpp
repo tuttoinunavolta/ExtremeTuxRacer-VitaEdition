@@ -17,6 +17,8 @@ GNU General Public License for more details.
 
 #include "ogl.h"
 #include "spx.h"
+#include <map>
+#include <vector>
 
 typedef struct {
     char name[40];
@@ -206,7 +208,15 @@ void Reshape (int w, int h) {
     glMatrixMode (GL_MODELVIEW );
 } 
 
-void DrawStdSphere (int num_divisions) {
+/* La sfera di raggio 1 si calcola una volta sola per ogni numero di
+   divisioni e poi si disegna con una chiamata sola: prima si ricalcolava
+   a ogni fotogramma, una chiamata per ogni fascia. Stessi triangoli. */
+struct TSphereMesh {
+	std::vector<GLfloat> vtx;	/* su una sfera unitaria fa anche da normale */
+	std::vector<GLushort> idx;
+};
+
+static void BuildStdSphere (int num_divisions, TSphereMesh &mesh) {
     double theta, phi, d_theta, d_phi, eps, twopi;
     double x, y, z;
     int div = num_divisions;
@@ -217,9 +227,6 @@ void DrawStdSphere (int num_divisions) {
     int max_vertices = 2+2*2*(num_divisions+2);
     GLfloat* vtx = (GLfloat*) alloca(3*max_vertices*sizeof(GLfloat));
     GLfloat* nrm = (GLfloat*) alloca(3*max_vertices*sizeof(GLfloat));
-
-    glEnableClientState(GL_VERTEX_ARRAY);
-    glEnableClientState(GL_NORMAL_ARRAY);
 
     for  (phi = 0.0; phi + eps < M_PI; phi += d_phi) {
 	double cos_theta, sin_theta;
@@ -315,13 +322,34 @@ void DrawStdSphere (int num_divisions) {
 		num_vertices++;
         } 
 
-	glNormalPointer(GL_FLOAT, 0, nrm);
-	glVertexPointer(3, GL_FLOAT, 0, vtx);
-	glDrawArrays(drawMode, 0, num_vertices);
+	/* ventagli e strisce diventano triangoli, con lo stesso verso */
+	GLushort base = mesh.vtx.size() / 3;
+	mesh.vtx.insert (mesh.vtx.end(), vtx, vtx + 3 * num_vertices);
+	for (int i = 0; i + 2 < num_vertices; i++) {
+		int a, b, c = i + 2;
+		if (drawMode == GL_TRIANGLE_FAN) { a = 0; b = i + 1; }
+		else if (i & 1) { a = i + 1; b = i; }
+		else { a = i; b = i + 1; }
+		mesh.idx.push_back (base + a);
+		mesh.idx.push_back (base + b);
+		mesh.idx.push_back (base + c);
+	}
     }
+} 
 
-    glDisableClientState(GL_NORMAL_ARRAY);
-    glDisableClientState(GL_VERTEX_ARRAY);
+void DrawStdSphere (int num_divisions) {
+	static std::map<int, TSphereMesh> cache;
+	TSphereMesh &mesh = cache[num_divisions];
+	if (mesh.idx.empty()) BuildStdSphere (num_divisions, mesh);
+	if (mesh.idx.empty()) return;
+
+	glEnableClientState (GL_VERTEX_ARRAY);
+	glEnableClientState (GL_NORMAL_ARRAY);
+	glVertexPointer (3, GL_FLOAT, 0, &mesh.vtx[0]);
+	glNormalPointer (GL_FLOAT, 0, &mesh.vtx[0]);
+	glDrawElements (GL_TRIANGLES, mesh.idx.size(), GL_UNSIGNED_SHORT, &mesh.idx[0]);
+	glDisableClientState (GL_NORMAL_ARRAY);
+	glDisableClientState (GL_VERTEX_ARRAY);
 } 
 
 // ====================================================================
