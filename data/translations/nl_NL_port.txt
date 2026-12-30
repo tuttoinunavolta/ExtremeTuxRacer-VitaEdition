@@ -1,0 +1,206 @@
+# inglese<TAB>italiano<TAB>traduzione (italiano vuoto = nomi e descrizioni delle gare)
+Loading resources,	Caricamento in corso,	Laden,
+please wait ...	attendi...	wacht even ...
+Select your player name	Scegli il giocatore	Kies je speler
+Select a character	Scegli il personaggio	Kies een personage
+Light	Luce	Licht
+Snow	Neve	Sneeuw
+Wind	Vento	Wind
+Mirror	Specchio	Spiegel
+Random	Casuale	Willekeurig
+Time of day and sky:	Orario e cielo:	Tijdstip en lucht:
+sunny, cloudy,	sole, nuvole,	zonnig, bewolkt,
+evening or night.	sera o notte.	avond of nacht.
+Snowfall during the race.	Nevicata durante la gara.	Sneeuwval in de race.
+Heavy snow makes it	Se è fitta si vede	Bij veel sneeuw
+harder to see.	peggio la pista.	zie je minder.
+Wind pushes you	Il vento ti spinge	De wind duwt je
+while you race:	mentre corri: più è	onderweg:
+the stronger, the more.	forte, più ti sposta.	hoe harder, hoe meer.
+Mirrored course:	Pista a specchio:	Gespiegelde baan:
+left turns become	le curve a sinistra	linkse bochten worden
+right turns.	diventano curve a destra.	rechtse bochten.
+Light, snow, wind and	Luce, neve, vento e	Licht, sneeuw, wind en
+mirror are picked at	pista a specchio:	spiegelmodus wordt bij de
+random at the start.	a caso al via.	start geloot.
+Author: 	Autore: 	Maker: 
+Author:  	Autore:  	Maker:  
+Event	Evento	Toernooi
+Cup	Coppa	Beker
+ races, one after another:	 gare, una dopo l'altra:	 races na elkaar:
+Highscore list	Classifica	Topscores
+No entries for this race	Nessun record per questa pista	Nog geen tijden voor deze baan
+  herrings	  aringhe	  haringen
+Back: X, circle or touch	Indietro: X, cerchio o touch	Terug: X, cirkel of touch
+Back: circle or touch	Indietro: cerchio o touch	Terug: cirkel of touch
+Extra characters	Personaggi extra	Extra personages
+On	Sì	Aan
+Off	No	Uit
+Save	Salva	Opslaan
+Up/down: select    Left/right: change    X: save    O: cancel	Su/giù: scegli    Sinistra/destra: cambia    X: salva    O: annulla	Omhoog/omlaag: kies    Links/rechts: wijzig    X: opslaan    O: annuleer
+Up/down: select    Left/right: change	Su/giù: scegli    Sinistra/destra: cambia	Omhoog/omlaag: kies    Links/rechts: wijzig
+Paused	Pausa	Pauze
+Resume	Riprendi	Verder
+How to play	Come si gioca	Zo speel je
+Abandon race	Abbandona gara	Race opgeven
+Level	Livello	Level
+Herring	Aringhe	Haringen
+Time (s)	Tempo (s)	Tijd (s)
+Score:  	Punteggio:  	Score:  
+Herring:  	Aringhe:  	Haringen:  
+Time:  	Tempo:  	Tijd:  
+Path length:  	Distanza:  	Afstand:  
+Average speed:  	Velocità media:  	Gem. tempo:  
+Position 	Posizione 	Plek 
+ in highscore list	 in classifica	 in de topscores
+Sunny	Sole	Zonnig
+Cloudy	Nuvole	Bewolkt
+Evening	Sera	Avond
+Night	Notte	Nacht
+None	Nessuna	Geen
+Light	Leggera	Licht
+Medium	Media	Gemiddeld
+Heavy	Fitta	Hevig
+None	Nessuno	Geen
+Light	Debole	Zwak
+Medium	Medio	Matig
+Strong	Forte	Sterk
+Steer	Sterza	Stuur
+left stick, D-pad or tilt the console	levetta, frecce o giroscopio	stick, D-pad of console kantelen
+Push	Spingi	Zet af
+stick or D-pad up	levetta o freccia in su	stick of D-pad omhoog
+Brake	Frena	Rem
+stick or D-pad down	levetta o freccia in giù	stick of D-pad omlaag
+Jump	Salta	Spring
+hold X, then release	tieni premuto X e rilascia	X vasthouden, dan loslaten
+Tricks in the air	Acrobazie in volo	Trucs in de lucht
+Square + stick, D-pad or tilt	Quadrato + levetta, frecce, giroscopio	Vierkant + stick, D-pad of kantelen
+Pause	Pausa	Pauze
+START	START	START
+SELECT	SELECT	SELECT
+Show FPS	Mostra FPS	FPS tonen
+Triangle	Triangolo	Driehoek
+In menus	Nei menu	In menu's
+stick or D-pad, X ok, O back, touch	levetta o frecce, X ok, O indietro, touch	stick/D-pad, X ok, O terug, touch
+Achievements	Obiettivi	Prestaties
+Achievement unlocked: 	Obiettivo sbloccato: 	Prestatie behaald: 
+First descent	Prima discesa	Eerste afdaling
+Feast	Scorpacciata	Smulfeest
+Great fisher	Gran pescatore	Meestervisser
+Canadian champion	Campione del Canada	Canada-kampioen
+Swiss champion	Campione di Svizzera	Zwitserland-kampioen
+Acrobat	Acrobata	Acrobaat
+Lightning	Saetta	Bliksem
+Into the blizzard	Nella bufera	De sneeuwstorm in
+Through the mirror	Attraverso lo specchio	Door de spiegel
+Explorer	Esploratore	Ontdekker
+Globetrotter	Giramondo	Wereldreiziger
+Secret friends	Amici segreti	Geheime vrienden
+Finish a race	Arriva al traguardo	Rijd een race uit
+50 herring in one race	50 aringhe in una gara	50 haringen in één race
+1000 herring in total	1000 aringhe in totale	1000 haringen in totaal
+Win the Canadian Cup	Vinci la Coppa del Canada	Win de Canadese beker
+Win the Swiss Cup	Vinci la Coppa Svizzera	Win de Zwitserse beker
+3 tricks in one race	3 acrobazie in una gara	3 trucs in één race
+Average 75 km/h or more	Media di almeno 75 km/h	Gemiddeld 75 km/u of meer
+Finish in heavy snow	Arriva al traguardo con la neve fitta	Finish bij hevige sneeuw
+Finish a mirrored course	Finisci una pista a specchio	Voltooi een gespiegelde baan
+Finish 10 different courses	Finisci 10 piste diverse	Voltooi 10 verschillende banen
+Finish 30 different courses	Finisci 30 piste diverse	Voltooi 30 verschillende banen
+Race with Pablo, Kirby and Esli	Gareggia nei panni di Pablo, Kirby ed Esli	Race met Pablo, Kirby en Esli
+unknown		onbekend
+Canadian Cup		Canadese beker
+Swiss Cup		Zwitserse beker
+Tux Racer Classics		Tux Racer-klassiekers
+Bunny Hill		Konijnenheuvel
+Twisty Slope		Kronkelhelling
+Bumpy Ride		Hobbelrit
+Explore The Mountains		Verken de bergen
+Frozen Lakes		Bevroren meren
+Challenge One		Eerste uitdaging
+The Downhill Fear		Angst voor de afdaling
+In Search Of Vodka		Op zoek naar wodka
+Hippo Run		Nijlpaardbaan
+Who Says Penguins Can't Fly?		Wie zegt dat pinguïns niet vliegen?
+Quiet River		Stille rivier
+Frozen River		Bevroren rivier
+Secret Valleys		Geheime valleien
+The Chinese Wall		De Chinese Muur
+Wild Mountains		Wilde bergen
+Keep Your Country Tidy		Houd je land schoon
+In The Search Of the Holy Grail		Op zoek naar de Heilige Graal
+Milos Castle		Milos' kasteel
+Path of Daggers		Pad der dolken
+This Means Something		Dit betekent iets
+Tux At Home		Tux thuis
+Chragi's Gagiwaetter		Chragi's Gagiwaetter
+Bronze Set		Bronzen set
+Come Peces		Viseter
+Desperation		Wanhoop
+El Reto		De uitdaging
+Follow the White Rabbit		Volg het witte konijn
+60 herrings half pipe		Halfpipe 60 haringen
+I Like Spike		Ik hou van stekels
+Inception		Inception
+Maze		Doolhof
+Penguin's Day		Pinguïndag
+Pygoscelis adeliae		Pygoscelis adeliae
+Rock'n'Roll		Rock'n'Roll
+Slide or Fly		Glijden of vliegen
+Snow Run 1		Sneeuwrace 1
+Snow Run 2		Sneeuwrace 2
+The Long Ride		De lange rit
+Touch the Moon		Raak de maan aan
+Touristic Ride		Toeristenritje
+TuXway		TuXway
+Twists		Bochten
+Tux's Wild Ride		Tux' wilde rit
+Wild West Chute Out		Wildwestglijbaan
+A long way to the end of the world.		Ver weg, tot aan het einde van de wereld.
+Let's start out easy, just collect the herring in the time limit and you'll be fine. The best part is that you don't have to use those stupid T-bar lifts.		Rustig beginnen: pak de haringen binnen de tijd en klaar. Het mooiste: geen stomme sleepliften!
+Tight twists make grabbing herring difficult.  Hard turns and not too much braking will lead you to victory.		Bij scherpe bochten zijn haringen lastig.  Stuur hard, rem weinig, dan win je.
+This hill has a series of ramps to tackle.  Be sure to line yourself up before getting airborne.		Hier komt de ene schans na de andere.  Zorg dat je goed staat voor je de lucht in gaat.
+If you don't reach time and herring try to find another way through the mountains.		Haal je de tijd of haringen niet? Zoek een andere weg door de bergen.
+A cold, silent world of rocks and ice. Regard your speed when you cross the lakes.		Een koude, stille wereld van rots en ijs. Let op je snelheid op de meren.
+A dangerous path along the mountains. Try to catch more than 60 herrings. It is possible!		Een gevaarlijk pad langs de bergen. Haal jij meer dan 60 haringen? Het kan!
+Downward the hill, sliding and jumping ...		De helling af, glijdend en springend ...
+A course with a bit of everything; bumpy ice, fast trenches, jumps, tree dodging and more. Hope you enjoy.		Van alles wat: hobbelig ijs, snelle geulen, sprongen, bomen ontwijken en meer. Veel plezier.
+The author says: This is a fast course that makes you think. There are three major sections to the course. The first is a twisty ride over hills and ice. The second is up on top, and the third is the fastest part of all.		De maker zegt: een snelle baan waarbij je moet nadenken. Drie delen: eerst bochten over heuvels en ijs, dan bovenlangs, en het derde is het snelst.
+A fast and stupid course but lot of people like it.		Een snelle, maffe baan die veel mensen leuk vinden.
+This one is willingly a very fast and technical ride. Keeping the pace and getting all the herrings will be quite tricky (yes, it _is_ possible) and it's easier to "fall" of the frozen river than to come back on it.		Een heel snelle, technische rit. Tempo houden en alle haringen pakken is lastig (maar het kan). Van de rivier glij je zo af, terugkomen is moeilijker.
+Keep your speed down to collect herring. If you rush you will hit the finish before you know it.		Houd je in, dan pak je de haringen. Als je racet, ben je bij de finish voor je het weet.
+Hidden places, some of them not easy to discover. There are 10 groups of dead trees - try to find them.		Verborgen plekken, sommige lastig te vinden. Er zijn 10 groepjes dode bomen: spoor ze op.
+Try to keep the top of the wall. In the case of falling down you need to find a ramp to jump back on the wall.		Blijf bovenop de muur. Val je eraf, zoek dan een schans om er weer op te springen.
+Cleft mountains of ice and snow - bizarre and dangerous. If you like climbing you are encouraged to quit the paths. But be careful!		Gekloofde bergen van ijs en sneeuw, grillig en gevaarlijk. Klim je graag? Ga dan van het pad af, maar kijk uit!
+Your task is to find the grail, and near the grail there are many herrings. Warning, it's extremely difficult to find the right path and the jumping ramps.		Vind de graal, daar liggen veel haringen. Let op: de juiste weg en de schansen zijn heel moeilijk te vinden.
+The course starts out with raised icy paths that are difficult to stay on. Keep your speed down to get those herring, but speed up to make those jumps. If you're lined up just right, get ready for a jump.		Je begint op hoge ijspaden waar je lastig op blijft. Langzaam voor de haringen, snel voor de sprongen. Sta je goed? Dan komt de sprong.
+Big spikes may prove to be the least of your worries on this course. Multiple paths allow you to take low or high roads, each with their own challenges.		Grote stekels zijn misschien je kleinste zorg. Ga bovenlangs of onderlangs, elke weg heeft zijn gevaren.
+One of the most popular courses from Bellyrub webpage		Een van de populairste banen van de Bellyrub-site.
+Ok, you can take the corridor on the right, the fastest and shortest way. But if you want to catch some herrings, you must enter the labyrinth of rooms on the left.		Rechts is de gang, de snelste en kortste weg. Wil je haringen, dan moet je links het doolhof van kamers in.
+The author says: a wicked course, wicked, wicked and very wicked indeed! Beginners stay home!		De maker zegt: een gemene baan, gemeen, gemeen en echt heel gemeen! Beginner? Blijf thuis!
+Circle: back to player	Cerchio: torna alla scelta di	Cirkel: terug naar keuze van
+and character select	giocatore e personaggio	speler en personage
+Gyro controls	Giroscopio	Bewegingsbesturing
+You get	Ottieni	Je krijgt
++1 life	+1 vita	+1 leven
++2 lives	+2 vite	+2 levens
+Your rating:	Il tuo voto:	Jouw cijfer:
+Quit the race	Abbandona la gara	Stoppen
+Leave the cup?	Lasciare la coppa?	Beker verlaten?
+If you leave now, you lose	Se esci adesso, perdi	Als je nu weggaat, verlies je
+your progress in this cup.	i progressi di questa coppa.	je voortgang in deze beker.
+Stay	Resta	Blijven
+Leave	Esci	Weggaan
+X: next    O: back	X: avanti    O: indietro	X: verder    O: terug
+Pass	Superata	Gehaald
+Locked character	Personaggio bloccato	Personage op slot
+Champion Tux	Tux Campione	Kampioen-Tux
+Unbeatable Tux	Tux Imbattibile	Onverslaanbare Tux
+Golden Tux	Tux Dorato	Gouden Tux
+Character unlocked: 	Personaggio sbloccato: 	Personage vrijgespeeld: 
+Characters unlocked: 	Personaggi sbloccati: 	Personages vrijgespeeld: 
+To see it, turn on Extra characters in Settings	Per vederlo, attiva i Personaggi extra in Impostazioni	Zet Extra personages aan in Opties
+To see them, turn on Extra characters in Settings	Per vederli, attiva i Personaggi extra in Impostazioni	Zet Extra personages aan in Opties
+  pts	  pts	  ptn
+  km/h	  km/h	  km/u
+Press X to continue	Premi X per proseguire	Druk op X om verder te gaan

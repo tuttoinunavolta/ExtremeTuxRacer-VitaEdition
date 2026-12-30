@@ -1,0 +1,44 @@
+# Please, don't change the idx
+
+*[idx] 0 [trans] DRÜCK EINE TASTE
+*[idx] 1 [trans] Turnier spielen
+*[idx] 2 [trans] Freies Rennen
+*[idx] 3 [trans] Optionen
+*[idx] 4 [trans] Mitwirkende
+*[idx] 5 [trans] Beenden
+*[idx] 6 [trans] Wähle ein Turnier
+*[idx] 7 [trans] Wähle einen Pokal
+*[idx] 8 [trans] Zurück
+*[idx] 9 [trans] Weiter
+*[idx] 10 [trans] Dieser Pokal ist noch gesperrt
+*[idx] 11 [trans] Heringe:
+*[idx] 12 [trans] Zeit:
+*[idx] 13 [trans] Los!
+*[idx] 14 [trans] Sekunden
+*[idx] 15 [trans] OK
+*[idx] 16 [trans] Stark! Der Pokal gehört dir!
+*[idx] 17 [trans] Du bist jetzt auf Level
+*[idx] 18 [trans] Schade, nicht geschafft
+*[idx] 19 [trans] Keine Leben mehr
+*[idx] 20 [trans] Wähle eine Strecke
+*[idx] 21 [trans] Verpatzt, -1 Leben
+*[idx] 22 [trans] Geschafft, kein Extraleben
+*[idx] 23 [trans] Geschafft, +1 Leben
+*[idx] 24 [trans] Geschafft, +2 Leben
+*[idx] 25 [trans] Rennen abgebrochen
+*[idx] 26 [trans] Punkte:
+*[idx] 27 [trans] Punkte
+*[idx] 28 [trans] Abbrechen
+*[idx] 29 [trans] Lädt
+*[idx] 30 [trans] Warte ...
+*[idx] 31 [trans] Vollbild:
+*[idx] 32 [trans] Auflösung:
+*[idx] 33 [trans] Musik
+*[idx] 34 [trans] Effekte
+*[idx] 35 [trans] Sprache
+*[idx] 36 [trans] Details:
+*[idx] 37 [trans] Autor:
+*[idx] 38 [trans] Turnier:
+*[idx] 39 [trans] Pokal:
+*[idx] 40 [trans] Rennen vorbei
+*[idx] 43 [trans] Hilfe

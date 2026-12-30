@@ -1,0 +1,206 @@
+# inglese<TAB>italiano<TAB>traduzione (italiano vuoto = nomi e descrizioni delle gare)
+Loading resources,	Caricamento in corso,	Ladataan,
+please wait ...	attendi...	odota hetki ...
+Select your player name	Scegli il giocatore	Valitse pelaajasi
+Select a character	Scegli il personaggio	Valitse hahmo
+Light	Luce	Valo
+Snow	Neve	Lumi
+Wind	Vento	Tuuli
+Mirror	Specchio	Peili
+Random	Casuale	Arvottu
+Time of day and sky:	Orario e cielo:	Aika ja taivas:
+sunny, cloudy,	sole, nuvole,	aurinkoista, pilvistä,
+evening or night.	sera o notte.	ilta tai yö.
+Snowfall during the race.	Nevicata durante la gara.	Lumisadetta kisan aikana.
+Heavy snow makes it	Se è fitta si vede	Sakeassa lumisateessa
+harder to see.	peggio la pista.	näet huonommin.
+Wind pushes you	Il vento ti spinge	Tuuli työntää sinua,
+while you race:	mentre corri: più è	kun lasket:
+the stronger, the more.	forte, più ti sposta.	mitä kovempi, sitä enemmän.
+Mirrored course:	Pista a specchio:	Peilattu rata:
+left turns become	le curve a sinistra	vasemmat mutkat
+right turns.	diventano curve a destra.	kääntyvät oikealle.
+Light, snow, wind and	Luce, neve, vento e	Valo, lumi, tuuli ja
+mirror are picked at	pista a specchio:	peili arvotaan
+random at the start.	a caso al via.	lähdössä.
+Author: 	Autore: 	Tekijä: 
+Author:  	Autore:  	Tekijä:  
+Event	Evento	Turnaus
+Cup	Coppa	Cup
+ races, one after another:	 gare, una dopo l'altra:	 kisaa peräkkäin:
+Highscore list	Classifica	Parhaat tulokset
+No entries for this race	Nessun record per questa pista	Tällä radalla ei vielä tuloksia
+  herrings	  aringhe	  silliä
+Back: X, circle or touch	Indietro: X, cerchio o touch	Takaisin: X, ympyrä tai kosketus
+Back: circle or touch	Indietro: cerchio o touch	Takaisin: ympyrä tai kosketus
+Extra characters	Personaggi extra	Lisähahmot
+On	Sì	Päällä
+Off	No	Pois
+Save	Salva	Tallenna
+Up/down: select    Left/right: change    X: save    O: cancel	Su/giù: scegli    Sinistra/destra: cambia    X: salva    O: annulla	Ylös/alas: valitse    Vasen/oikea: muuta    X: tallenna    O: peruuta
+Up/down: select    Left/right: change	Su/giù: scegli    Sinistra/destra: cambia	Ylös/alas: valitse    Vasen/oikea: muuta
+Paused	Pausa	Tauko
+Resume	Riprendi	Jatka
+How to play	Come si gioca	Näin pelaat
+Abandon race	Abbandona gara	Keskeytä kisa
+Level	Livello	Taso
+Herring	Aringhe	Sillit
+Time (s)	Tempo (s)	Aika (s)
+Score:  	Punteggio:  	Pisteet:  
+Herring:  	Aringhe:  	Sillit:  
+Time:  	Tempo:  	Aika:  
+Path length:  	Distanza:  	Matka:  
+Average speed:  	Velocità media:  	Keskinopeus:  
+Position 	Posizione 	Sija 
+ in highscore list	 in classifica	 parhaiden listalla
+Sunny	Sole	Aurinko
+Cloudy	Nuvole	Pilvet
+Evening	Sera	Ilta
+Night	Notte	Yö
+None	Nessuna	Ei yhtään
+Light	Leggera	Vähän
+Medium	Media	Kohtalainen
+Heavy	Fitta	Sakea
+None	Nessuno	Tyyni
+Light	Debole	Heikko
+Medium	Medio	Kohtalainen
+Strong	Forte	Kova
+Steer	Sterza	Ohjaa
+left stick, D-pad or tilt the console	levetta, frecce o giroscopio	tatti, ristiohjain tai kallistus
+Push	Spingi	Vauhtia
+stick or D-pad up	levetta o freccia in su	tatti tai ristiohjain ylös
+Brake	Frena	Jarruta
+stick or D-pad down	levetta o freccia in giù	tatti tai ristiohjain alas
+Jump	Salta	Hyppää
+hold X, then release	tieni premuto X e rilascia	pidä X pohjassa ja päästä
+Tricks in the air	Acrobazie in volo	Temput ilmassa
+Square + stick, D-pad or tilt	Quadrato + levetta, frecce, giroscopio	Neliö + tatti, ristiohjain tai kallistus
+Pause	Pausa	Tauko
+START	START	START
+SELECT	SELECT	SELECT
+Show FPS	Mostra FPS	Näytä FPS
+Triangle	Triangolo	Kolmio
+In menus	Nei menu	Valikoissa
+stick or D-pad, X ok, O back, touch	levetta o frecce, X ok, O indietro, touch	tatti/nuolet, X ok, O takaisin, kosketus
+Achievements	Obiettivi	Saavutukset
+Achievement unlocked: 	Obiettivo sbloccato: 	Saavutus avattu: 
+First descent	Prima discesa	Ensilasku
+Feast	Scorpacciata	Herkkuhetki
+Great fisher	Gran pescatore	Mestarikalastaja
+Canadian champion	Campione del Canada	Kanadan mestari
+Swiss champion	Campione di Svizzera	Sveitsin mestari
+Acrobat	Acrobata	Akrobaatti
+Lightning	Saetta	Salama
+Into the blizzard	Nella bufera	Lumimyrskyyn
+Through the mirror	Attraverso lo specchio	Peilin läpi
+Explorer	Esploratore	Löytöretkeilijä
+Globetrotter	Giramondo	Maailmanmatkaaja
+Secret friends	Amici segreti	Salaiset kaverit
+Finish a race	Arriva al traguardo	Aja kisa maaliin
+50 herring in one race	50 aringhe in una gara	50 silliä yhdessä kisassa
+1000 herring in total	1000 aringhe in totale	1000 silliä yhteensä
+Win the Canadian Cup	Vinci la Coppa del Canada	Voita Kanadan cup
+Win the Swiss Cup	Vinci la Coppa Svizzera	Voita Sveitsin cup
+3 tricks in one race	3 acrobazie in una gara	3 temppua yhdessä kisassa
+Average 75 km/h or more	Media di almeno 75 km/h	Keskinopeus vähintään 75 km/h
+Finish in heavy snow	Arriva al traguardo con la neve fitta	Maaliin sakeassa lumisateessa
+Finish a mirrored course	Finisci una pista a specchio	Aja peilattu rata maaliin
+Finish 10 different courses	Finisci 10 piste diverse	Aja 10 eri rataa maaliin
+Finish 30 different courses	Finisci 30 piste diverse	Aja 30 eri rataa maaliin
+Race with Pablo, Kirby and Esli	Gareggia nei panni di Pablo, Kirby ed Esli	Laske Pablona, Kirbynä ja Eslinä
+unknown		tuntematon
+Canadian Cup		Kanadan cup
+Swiss Cup		Sveitsin cup
+Tux Racer Classics		Tux Racer -klassikot
+Bunny Hill		Pupumäki
+Twisty Slope		Mutkarinne
+Bumpy Ride		Töyssykyyti
+Explore The Mountains		Tutki vuoria
+Frozen Lakes		Jäätyneet järvet
+Challenge One		Ensimmäinen koitos
+The Downhill Fear		Alamäen kauhu
+In Search Of Vodka		Vodkaa etsimässä
+Hippo Run		Virtahepobaana
+Who Says Penguins Can't Fly?		Eivätkö pingviinit muka lennä?
+Quiet River		Tyyni joki
+Frozen River		Jäätynyt joki
+Secret Valleys		Salaiset laaksot
+The Chinese Wall		Kiinan muuri
+Wild Mountains		Villit vuoret
+Keep Your Country Tidy		Pidä maasi siistinä
+In The Search Of the Holy Grail		Graalin maljaa etsimässä
+Milos Castle		Milosin linna
+Path of Daggers		Tikarien polku
+This Means Something		Tämä merkitsee jotain
+Tux At Home		Tux kotonaan
+Chragi's Gagiwaetter		Chragin Gagiwaetter
+Bronze Set		Pronssisarja
+Come Peces		Kalansyöjät
+Desperation		Epätoivo
+El Reto		Haaste
+Follow the White Rabbit		Seuraa valkoista kania
+60 herrings half pipe		60 sillin halfpipe
+I Like Spike		Tykkään piikeistä
+Inception		Inception
+Maze		Sokkelo
+Penguin's Day		Pingviinin päivä
+Pygoscelis adeliae		Pygoscelis adeliae
+Rock'n'Roll		Rock'n'Roll
+Slide or Fly		Liu'u tai lennä
+Snow Run 1		Lumikisa 1
+Snow Run 2		Lumikisa 2
+The Long Ride		Pitkä reissu
+Touch the Moon		Kosketa kuuta
+Touristic Ride		Turistikierros
+TuXway		TuXway
+Twists		Mutkat
+Tux's Wild Ride		Tuxin hurja kyyti
+Wild West Chute Out		Villin lännen liukumäki
+A long way to the end of the world.		Pitkä matka maailman ääriin.
+Let's start out easy, just collect the herring in the time limit and you'll be fine. The best part is that you don't have to use those stupid T-bar lifts.		Aloitetaan rennosti: kerää sillit ennen kuin aika loppuu, siinä kaikki. Parasta on, ettei tarvita typeriä ankkurihissejä!
+Tight twists make grabbing herring difficult.  Hard turns and not too much braking will lead you to victory.		Tiukat mutkat tekevät sillien nappaamisesta hankalaa.  Käännä jyrkästi ja jarruta vähän, niin voitat.
+This hill has a series of ramps to tackle.  Be sure to line yourself up before getting airborne.		Tässä mäessä on hyppyri toisensa perään.  Suorista itsesi ennen kuin nouset ilmaan.
+If you don't reach time and herring try to find another way through the mountains.		Eikö aika tai sillit riitä? Etsi toinen reitti vuorten läpi.
+A cold, silent world of rocks and ice. Regard your speed when you cross the lakes.		Kylmä, hiljainen kivien ja jään maailma. Varo vauhtiasi, kun ylität järviä.
+A dangerous path along the mountains. Try to catch more than 60 herrings. It is possible!		Vaarallinen polku vuoren rinteellä. Saatko yli 60 silliä? Se on mahdollista!
+Downward the hill, sliding and jumping ...		Rinnettä alas liukuen ja hyppien ...
+A course with a bit of everything; bumpy ice, fast trenches, jumps, tree dodging and more. Hope you enjoy.		Vähän kaikkea: töyssyistä jäätä, nopeita kouruja, hyppyjä, puiden väistelyä ja muuta. Pidä hauskaa.
+The author says: This is a fast course that makes you think. There are three major sections to the course. The first is a twisty ride over hills and ice. The second is up on top, and the third is the fastest part of all.		Tekijä sanoo: nopea rata, joka pistää miettimään. Kolme osaa: ensin mutkia yli kumpujen ja jään, sitten ylhäällä, ja kolmas on kaikkein nopein.
+A fast and stupid course but lot of people like it.		Nopea ja hölmö rata, josta moni tykkää.
+This one is willingly a very fast and technical ride. Keeping the pace and getting all the herrings will be quite tricky (yes, it _is_ possible) and it's easier to "fall" of the frozen river than to come back on it.		Tosi nopea ja tekninen lasku. Vauhdin pitäminen ja kaikkien sillien kerääminen on hankalaa (mutta mahdollista). Jäätyneeltä joelta putoaa helposti, takaisin on vaikea päästä.
+Keep your speed down to collect herring. If you rush you will hit the finish before you know it.		Pidä vauhti maltillisena, niin saat sillit. Jos kaahaat, olet maalissa ennen kuin huomaatkaan.
+Hidden places, some of them not easy to discover. There are 10 groups of dead trees - try to find them.		Piilopaikkoja, joista osaa ei ole helppo löytää. Kuolleita puita on 10 ryhmää: etsi ne.
+Try to keep the top of the wall. In the case of falling down you need to find a ramp to jump back on the wall.		Yritä pysyä muurin päällä. Jos putoat, etsi hyppyri takaisin ylös.
+Cleft mountains of ice and snow - bizarre and dangerous. If you like climbing you are encouraged to quit the paths. But be careful!		Halkeilevia jää- ja lumivuoria, outoja ja vaarallisia. Tykkäätkö kiipeillä? Poikkea siis poluilta, mutta varovasti!
+Your task is to find the grail, and near the grail there are many herrings. Warning, it's extremely difficult to find the right path and the jumping ramps.		Etsi Graalin malja, sen lähellä on paljon sillejä. Varoitus: oikeaa reittiä ja hyppyreitä on todella vaikea löytää.
+The course starts out with raised icy paths that are difficult to stay on. Keep your speed down to get those herring, but speed up to make those jumps. If you're lined up just right, get ready for a jump.		Alussa on korkeita jäisiä polkuja, joilla on vaikea pysyä. Hidasta sillien kohdalla, kiihdytä hyppyihin. Jos olet suorassa, valmistaudu hyppyyn.
+Big spikes may prove to be the least of your worries on this course. Multiple paths allow you to take low or high roads, each with their own challenges.		Isot piikit voivat olla pienin murheesi tällä radalla. Voit mennä ylä- tai alakautta, ja kummallakin on omat haasteensa.
+One of the most popular courses from Bellyrub webpage		Yksi Bellyrub-sivuston suosituimmista radoista.
+Ok, you can take the corridor on the right, the fastest and shortest way. But if you want to catch some herrings, you must enter the labyrinth of rooms on the left.		Oikealla on käytävä, nopein ja lyhin tie. Jos haluat sillejä, mene vasemmalle huonesokkeloon.
+The author says: a wicked course, wicked, wicked and very wicked indeed! Beginners stay home!		Tekijä sanoo: ilkeä rata, ilkeä, ilkeä ja todella ilkeä! Aloittelija? Pysy kotona!
+Circle: back to player	Cerchio: torna alla scelta di	Ympyrä: takaisin pelaajan
+and character select	giocatore e personaggio	ja hahmon valintaan
+Gyro controls	Giroscopio	Liikeohjaus
+You get	Ottieni	Saat
++1 life	+1 vita	+1 elämä
++2 lives	+2 vite	+2 elämää
+Your rating:	Il tuo voto:	Arviosi:
+Quit the race	Abbandona la gara	Keskeytä
+Leave the cup?	Lasciare la coppa?	Jätätkö cupin?
+If you leave now, you lose	Se esci adesso, perdi	Jos lähdet nyt, menetät
+your progress in this cup.	i progressi di questa coppa.	etenemisesi tässä cupissa.
+Stay	Resta	Pysy
+Leave	Esci	Poistu
+X: next    O: back	X: avanti    O: indietro	X: seuraava    O: takaisin
+Pass	Superata	Läpäisty
+Locked character	Personaggio bloccato	Hahmo lukossa
+Champion Tux	Tux Campione	Mestari-Tux
+Unbeatable Tux	Tux Imbattibile	Voittamaton Tux
+Golden Tux	Tux Dorato	Kultainen Tux
+Character unlocked: 	Personaggio sbloccato: 	Hahmo avattu: 
+Characters unlocked: 	Personaggi sbloccati: 	Hahmot avattu: 
+To see it, turn on Extra characters in Settings	Per vederlo, attiva i Personaggi extra in Impostazioni	Ota lisähahmot käyttöön asetuksissa
+To see them, turn on Extra characters in Settings	Per vederli, attiva i Personaggi extra in Impostazioni	Ota lisähahmot käyttöön asetuksissa
+  pts	  pts	  p
+  km/h	  km/h	  km/h
+Press X to continue	Premi X per proseguire	Jatka painamalla X

@@ -1,0 +1,131 @@
+# Esli, chubby golden tabby cat - character for Extreme Tux Racer (spheres format)
+
+# Materials
+*[material] 1 [mat] coat [diff] 0.60 0.45 0.28 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] dorso [diff] 0.49 0.37 0.24 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] gold [diff] 0.77 0.55 0.29 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] zampe [diff] 0.71 0.54 0.34 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] piede [diff] 0.74 0.62 0.45 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] cream [diff] 0.92 0.84 0.70 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] stripe [diff] 0.25 0.18 0.12 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] black [diff] 0.12 0.09 0.08 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] inner [diff] 0.83 0.64 0.56 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] whisker [diff] 0.97 0.94 0.85 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] nose [diff] 0.55 0.33 0.29 [spec] 0.2 0.2 0.2 [exp] 20.0
+*[material] 1 [mat] tongue [diff] 0.89 0.49 0.53 [spec] 0.15 0.15 0.15 [exp] 20.0
+*[material] 1 [mat] rim [diff] 0.16 0.11 0.07 [spec] 0.1 0.1 0.1 [exp] 10.0
+*[material] 1 [mat] iris [diff] 0.75 0.63 0.24 [spec] 0.4 0.4 0.4 [exp] 40.0
+*[material] 1 [mat] pupil [diff] 0.05 0.04 0.03 [spec] 0.6 0.6 0.6 [exp] 70.0
+*[material] 1 [mat] glint [diff] 0.98 0.98 0.98 [spec] 0.2 0.2 0.2 [exp] 10.0
+
+# Skeleton (same joints as Tux)
+*[node] 1 [par] 0 [order] 04 [trans] 0.000 -0.014 0.015 [scale] 0.345 0.345 0.345 [name] complete figure
+*[node] 3 [par] 1 [order] 0 [trans] 0.00 0.40 0.05 [name] breast
+*[node] 5 [par] 1 [order] 02 [trans] 0.00 0.90 0.07 [rot] 0.00 90.00 0.00 [name] neck and head
+*[node] 6 [par] 5 [joint] neck [name] joint for neck
+*[node] 7 [par] 6 [order] 2 [rot] 0.00 -90.00 0.00 [name] neck and head
+*[node] 11 [par] 7 [order] 02 [trans] 0.00 0.30 0.07 [rot] 0.00 90.00 0.00 [name] head
+*[node] 12 [par] 11 [joint] head [name] joint for head
+*[node] 14 [par] 12 [order] 02 [trans] 0.00 0.20 0.00 [rot] 0.00 -90.00 0.00 [name] head
+*[node] 22 [par] 3 [order] 2031 [trans] -0.56 0.30 0.00 [rot] 90.00 180.00 45.00 [name] left arm
+*[node] 23 [par] 22 [joint] left_shldr [name] joint for left shoulder
+*[node] 24 [par] 23 [order] 01 [trans] -0.22 0.00 0.00 [rot] -90.00 0.00 0.00 [name] left arm
+*[node] 26 [par] 3 [order] 031 [trans] -0.56 0.30 0.00 [rot] -90.00 0.00 45.00 [name] right arm
+*[node] 27 [par] 26 [joint] right_shldr [name] joint for right shoulder
+*[node] 28 [par] 27 [order] 01 [trans] -0.22 0.00 0.00 [rot] 90.00 0.00 0.00 [name] right arm
+*[node] 46 [par] 1 [order] 209 [trans] -0.28 -0.80 0.00 [rot] 0.00 180.00 110.00 [name] left leg
+*[node] 47 [par] 46 [joint] left_hip [name] joint for left leg
+*[node] 48 [par] 47 [order] 02 [trans] 0.00 -0.10 0.00 [rot] 0.00 -110.00 0.00 [name] left leg
+*[node] 56 [par] 48 [order] 02 [trans] 0.00 -0.21 0.00 [rot] 0.00 90.00 0.00 [name] left lower leg and foot
+*[node] 57 [par] 56 [joint] left_knee [name] joint for left knee
+*[node] 58 [par] 57 [order] 02 [trans] 0.00 -0.13 0.00 [rot] 0.00 -90.00 0.00 [name] left lower leg and foot
+*[node] 64 [par] 58 [order] 02 [trans] 0.00 -0.18 0.00 [rot] 0.00 -50.00 0.00 [name] left foot
+*[node] 65 [par] 64 [joint] left_ankle [name] joint for left ankle
+*[node] 76 [par] 65 [order] 0 [trans] -0.13 0.00 0.00 [name] left foot
+*[node] 51 [par] 1 [order] 02 [trans] -0.28 -0.80 0.00 [rot] 0.00 -110.00 0.00 [name] right leg
+*[node] 52 [par] 51 [joint] right_hip [name] joint for right leg
+*[node] 53 [par] 52 [order] 02 [trans] 0.00 -0.10 0.00 [rot] 0.00 110.00 0.00 [name] right leg
+*[node] 60 [par] 53 [order] 02 [trans] 0.00 -0.21 0.00 [rot] 0.00 -90.00 0.00 [name] right lower leg and foot
+*[node] 61 [par] 60 [joint] right_knee [name] joint for right knee
+*[node] 62 [par] 61 [order] 02 [trans] 0.00 -0.13 0.00 [rot] 0.00 90.00 0.00 [name] right lower leg and foot
+*[node] 66 [par] 62 [order] 02 [trans] 0.00 -0.18 0.00 [rot] 0.00 50.00 0.00 [name] right foot
+*[node] 67 [par] 66 [joint] right_ankle [name] joint for right ankle
+*[node] 81 [par] 67 [order] 0 [trans] -0.13 0.00 0.00 [name] right foot
+*[node] 68 [par] 1 [order] 01 [trans] 0.00 -0.40 -0.50 [rot] -60.00 0.00 0.00 [name] tail
+*[node] 69 [par] 68 [joint] tail [name] joint for tail
+*[node] 70 [par] 69 [order] 0 [trans] 0.00 0.15 0.00 [name] tail
+
+# Body parts
+*[node] 86 [par] 1 [order] 012345 [trans] 0.000 -0.050 0.000 [rot] -0.00 0.00 -0.00 [scale] 0.850 0.940 0.660 [vis] 7 [mat] coat [name] body [shad] 1
+*[node] 87 [par] 1 [order] 012345 [trans] 0.000 0.440 0.020 [rot] -0.00 0.00 -0.00 [scale] 0.690 0.620 0.560 [vis] 5 [mat] coat [name] chest [shad] 1
+*[node] 88 [par] 1 [order] 012345 [trans] 0.000 -0.520 -0.020 [rot] -0.00 0.00 -0.00 [scale] 0.840 0.600 0.640 [vis] 5 [mat] coat [name] rump [shad] 1
+*[node] 89 [par] 1 [order] 012345 [trans] -0.370 -0.220 0.040 [rot] -0.00 0.00 -0.00 [scale] 0.560 0.660 0.550 [vis] 4 [mat] coat [name] flank
+*[node] 90 [par] 1 [order] 012345 [trans] 0.370 -0.220 0.040 [rot] -0.00 0.00 -0.00 [scale] 0.560 0.660 0.550 [vis] 4 [mat] coat [name] flank
+*[node] 91 [par] 1 [order] 012345 [trans] 0.000 -0.050 -0.290 [rot] -0.00 0.00 -0.00 [scale] 0.420 0.930 0.410 [vis] 5 [mat] dorso [name] saddle
+*[node] 92 [par] 1 [order] 012345 [trans] 0.000 -0.060 0.230 [rot] -0.00 0.00 -0.00 [scale] 0.820 0.860 0.520 [vis] 7 [mat] gold [name] belly [shad] 1
+*[node] 93 [par] 1 [order] 012345 [trans] 0.000 0.520 0.220 [rot] -0.00 0.00 -0.00 [scale] 0.600 0.570 0.460 [vis] 5 [mat] gold [name] bib
+*[node] 94 [par] 7 [order] 012345 [trans] 0.000 0.050 -0.000 [rot] -0.00 0.00 -0.00 [scale] 0.490 0.450 0.440 [vis] 4 [mat] coat [name] neck [shad] 1
+*[node] 95 [par] 7 [order] 012345 [trans] 0.000 -0.000 0.010 [rot] -0.00 0.00 -0.00 [scale] 0.520 0.055 0.475 [vis] 4 [mat] stripe [name] neck stripe
+*[node] 96 [par] 7 [order] 012345 [trans] 0.000 0.080 0.130 [rot] -0.00 0.00 -0.00 [scale] 0.430 0.380 0.370 [vis] 3 [mat] gold [name] throat
+*[node] 97 [par] 14 [order] 012345 [trans] 0.000 0.020 -0.020 [rot] -0.00 0.00 -0.00 [scale] 0.640 0.520 0.500 [vis] 7 [mat] coat [name] head [shad] 1
+*[node] 98 [par] 14 [order] 012345 [trans] 0.000 -0.000 0.290 [rot] -0.00 0.00 -0.00 [scale] 0.130 0.240 0.220 [vis] 4 [mat] zampe [name] nose bridge
+*[node] 99 [par] 14 [order] 012345 [trans] 0.000 -0.270 0.310 [rot] -0.00 0.00 -0.00 [scale] 0.220 0.130 0.210 [vis] 4 [mat] cream [name] chin
+*[node] 100 [par] 14 [order] 012345 [trans] -0.360 -0.120 0.080 [rot] -0.00 0.00 -0.00 [scale] 0.350 0.280 0.340 [vis] 4 [mat] coat [name] jowl [shad] 1
+*[node] 101 [par] 14 [order] 012345 [trans] -0.150 -0.155 0.380 [rot] -0.00 0.00 -0.00 [scale] 0.200 0.155 0.170 [vis] 3 [mat] cream [name] whisker pad
+*[node] 102 [par] 14 [order] 012345 [trans] -0.262 0.085 0.405 [rot] -0.00 0.00 -0.00 [scale] 0.135 0.125 0.070 [vis] 3 [mat] rim [name] eye rim
+*[node] 103 [par] 14 [order] 012345 [trans] -0.262 0.085 0.435 [rot] -0.00 0.00 -0.00 [scale] 0.110 0.102 0.065 [vis] 3 [mat] iris [name] eye
+*[node] 104 [par] 14 [order] 012345 [trans] -0.255 0.085 0.487 [rot] -0.00 0.00 -0.00 [scale] 0.062 0.074 0.020 [vis] 3 [mat] pupil [name] pupil
+*[node] 105 [par] 14 [order] 012345 [trans] -0.232 0.120 0.512 [rot] -0.00 0.00 -0.00 [scale] 0.020 0.022 0.012 [vis] 3 [mat] glint [name] glint
+*[node] 106 [par] 14 [order] 012345 [trans] -0.165 0.302 0.397 [rot] -30.16 8.17 -13.74 [scale] 0.030 0.126 0.022 [vis] 3 [mat] stripe [name] brow stripe
+*[node] 107 [par] 14 [order] 012345 [trans] -0.550 -0.060 0.347 [rot] 8.85 -29.44 107.59 [scale] 0.024 0.163 0.022 [vis] 3 [mat] stripe [name] cheek stripe
+*[node] 108 [par] 14 [order] 012345 [trans] -0.382 0.377 -0.090 [rot] -0.00 0.00 24.00 [scale] 0.215 0.310 0.095 [vis] 4 [mat] coat [name] ear [shad] 1
+*[node] 109 [par] 14 [order] 012345 [trans] -0.464 0.560 -0.090 [rot] -0.00 0.00 24.00 [scale] 0.092 0.185 0.060 [vis] 3 [mat] coat [name] ear [shad] 1
+*[node] 110 [par] 14 [order] 012345 [trans] -0.492 0.624 -0.090 [rot] -0.00 0.00 24.00 [scale] 0.082 0.124 0.053 [vis] 3 [mat] stripe [name] ear tip
+*[node] 111 [par] 14 [order] 012345 [trans] -0.423 0.469 -0.008 [rot] -0.00 0.00 24.00 [scale] 0.118 0.200 0.038 [vis] 3 [mat] inner [name] inner ear
+*[node] 112 [par] 14 [order] 012345 [trans] -0.540 -0.085 0.490 [rot] -1.23 -8.71 81.90 [scale] 0.009 0.347 0.009 [vis] 3 [mat] whisker [name] whisker
+*[node] 113 [par] 14 [order] 012345 [trans] -0.540 -0.220 0.490 [rot] 0.83 -8.80 95.42 [scale] 0.009 0.345 0.009 [vis] 3 [mat] whisker [name] whisker
+*[node] 114 [par] 14 [order] 012345 [trans] 0.360 -0.120 0.080 [rot] -0.00 0.00 -0.00 [scale] 0.350 0.280 0.340 [vis] 4 [mat] coat [name] jowl [shad] 1
+*[node] 115 [par] 14 [order] 012345 [trans] 0.150 -0.155 0.380 [rot] -0.00 0.00 -0.00 [scale] 0.200 0.155 0.170 [vis] 3 [mat] cream [name] whisker pad
+*[node] 116 [par] 14 [order] 012345 [trans] 0.262 0.085 0.405 [rot] -0.00 0.00 -0.00 [scale] 0.135 0.125 0.070 [vis] 3 [mat] rim [name] eye rim
+*[node] 117 [par] 14 [order] 012345 [trans] 0.262 0.085 0.435 [rot] -0.00 0.00 -0.00 [scale] 0.110 0.102 0.065 [vis] 3 [mat] iris [name] eye
+*[node] 118 [par] 14 [order] 012345 [trans] 0.255 0.085 0.487 [rot] -0.00 0.00 -0.00 [scale] 0.062 0.074 0.020 [vis] 3 [mat] pupil [name] pupil
+*[node] 119 [par] 14 [order] 012345 [trans] 0.232 0.120 0.512 [rot] -0.00 0.00 -0.00 [scale] 0.020 0.022 0.012 [vis] 3 [mat] glint [name] glint
+*[node] 120 [par] 14 [order] 012345 [trans] 0.165 0.302 0.397 [rot] -30.16 -8.17 13.74 [scale] 0.030 0.126 0.022 [vis] 3 [mat] stripe [name] brow stripe
+*[node] 121 [par] 14 [order] 012345 [trans] 0.550 -0.060 0.347 [rot] 8.85 29.44 -107.59 [scale] 0.024 0.163 0.022 [vis] 3 [mat] stripe [name] cheek stripe
+*[node] 122 [par] 14 [order] 012345 [trans] 0.382 0.377 -0.090 [rot] -0.00 0.00 -24.00 [scale] 0.215 0.310 0.095 [vis] 4 [mat] coat [name] ear [shad] 1
+*[node] 123 [par] 14 [order] 012345 [trans] 0.464 0.560 -0.090 [rot] -0.00 0.00 -24.00 [scale] 0.092 0.185 0.060 [vis] 3 [mat] coat [name] ear [shad] 1
+*[node] 124 [par] 14 [order] 012345 [trans] 0.492 0.624 -0.090 [rot] -0.00 0.00 -24.00 [scale] 0.082 0.124 0.053 [vis] 3 [mat] stripe [name] ear tip
+*[node] 125 [par] 14 [order] 012345 [trans] 0.423 0.469 -0.008 [rot] -0.00 0.00 -24.00 [scale] 0.118 0.200 0.038 [vis] 3 [mat] inner [name] inner ear
+*[node] 126 [par] 14 [order] 012345 [trans] 0.540 -0.085 0.490 [rot] -1.23 8.71 -81.90 [scale] 0.009 0.347 0.009 [vis] 3 [mat] whisker [name] whisker
+*[node] 127 [par] 14 [order] 012345 [trans] 0.540 -0.220 0.490 [rot] 0.83 8.80 -95.42 [scale] 0.009 0.345 0.009 [vis] 3 [mat] whisker [name] whisker
+*[node] 128 [par] 14 [order] 012345 [trans] 0.000 0.370 0.349 [rot] -41.67 0.00 -0.00 [scale] 0.026 0.154 0.022 [vis] 3 [mat] stripe [name] crown stripe
+*[node] 129 [par] 14 [order] 012345 [trans] 0.000 -0.038 0.555 [rot] -0.00 0.00 -0.00 [scale] 0.088 0.038 0.050 [vis] 3 [mat] nose [name] nose
+*[node] 130 [par] 14 [order] 012345 [trans] 0.000 -0.070 0.565 [rot] -0.00 0.00 -0.00 [scale] 0.038 0.042 0.045 [vis] 3 [mat] nose [name] nose tip
+*[node] 131 [par] 14 [order] 012345 [trans] 0.000 -0.120 0.569 [rot] 28.50 0.00 -180.00 [scale] 0.012 0.050 0.012 [vis] 3 [mat] rim [name] mouth
+*[node] 132 [par] 14 [order] 012345 [trans] -0.048 -0.175 0.551 [rot] -0.43 1.02 112.84 [scale] 0.012 0.062 0.012 [vis] 3 [mat] rim [name] mouth
+*[node] 133 [par] 14 [order] 012345 [trans] 0.048 -0.175 0.551 [rot] -0.43 -1.02 -112.84 [scale] 0.012 0.062 0.012 [vis] 3 [mat] rim [name] mouth
+*[node] 134 [par] 14 [order] 012345 [trans] 0.000 -0.220 0.525 [rot] -0.00 0.00 -0.00 [scale] 0.040 0.036 0.026 [vis] 3 [mat] tongue [name] tongue tip
+*[node] 135 [par] 7 [order] 012345 [trans] 0.000 0.050 -0.022 [rot] -0.00 0.00 -0.00 [scale] 0.446 0.461 0.451 [vis] 4 [mat] dorso [name] neck line
+*[node] 136 [par] 14 [order] 012345 [trans] 0.000 0.034 -0.044 [rot] -0.00 0.00 -0.00 [scale] 0.526 0.533 0.512 [vis] 7 [mat] dorso [name] head line
+*[node] 137 [par] 24 [order] 012345 [trans] 0.920 -0.841 -0.030 [rot] -180.00 -0.00 -135.00 [scale] 0.240 0.290 0.240 [vis] 4 [mat] coat [name] shoulder
+*[node] 138 [par] 24 [order] 012345 [trans] 1.104 -0.742 -0.225 [rot] 167.65 -25.92 -116.60 [scale] 0.200 0.320 0.200 [vis] 4 [mat] zampe [name] front leg [shad] 1
+*[node] 139 [par] 24 [order] 012345 [trans] 1.387 -0.587 -0.380 [rot] -180.00 -0.00 -135.00 [scale] 0.220 0.210 0.170 [vis] 4 [mat] piede [name] front paw [shad] 1
+*[node] 140 [par] 24 [order] 012345 [trans] 1.564 -0.537 -0.390 [rot] -180.00 -0.00 -135.00 [scale] 0.072 0.080 0.070 [vis] 3 [mat] piede [name] toe
+*[node] 141 [par] 24 [order] 012345 [trans] 1.436 -0.410 -0.390 [rot] -180.00 -0.00 -135.00 [scale] 0.072 0.080 0.070 [vis] 3 [mat] piede [name] toe
+*[node] 142 [par] 28 [order] 012345 [trans] 0.920 -0.841 0.030 [rot] -0.00 0.00 -45.00 [scale] 0.240 0.290 0.240 [vis] 4 [mat] coat [name] shoulder
+*[node] 143 [par] 28 [order] 012345 [trans] 1.104 -0.742 0.225 [rot] 12.35 -25.92 -63.40 [scale] 0.200 0.320 0.200 [vis] 4 [mat] zampe [name] front leg [shad] 1
+*[node] 144 [par] 28 [order] 012345 [trans] 1.387 -0.587 0.380 [rot] -0.00 0.00 -45.00 [scale] 0.220 0.210 0.170 [vis] 4 [mat] piede [name] front paw [shad] 1
+*[node] 145 [par] 28 [order] 012345 [trans] 1.436 -0.410 0.390 [rot] -0.00 0.00 -45.00 [scale] 0.072 0.080 0.070 [vis] 3 [mat] piede [name] toe
+*[node] 146 [par] 28 [order] 012345 [trans] 1.564 -0.537 0.390 [rot] -0.00 0.00 -45.00 [scale] 0.072 0.080 0.070 [vis] 3 [mat] piede [name] toe
+*[node] 147 [par] 48 [order] 012345 [trans] 0.820 0.180 -0.100 [rot] -180.00 -0.00 -180.00 [scale] 0.360 0.430 0.390 [vis] 4 [mat] zampe [name] haunch [shad] 1
+*[node] 148 [par] 58 [order] 012345 [trans] 0.780 0.210 -0.170 [rot] -176.19 -0.00 0.00 [scale] 0.190 0.250 0.190 [vis] 3 [mat] zampe [name] hind leg
+*[node] 149 [par] 76 [order] 012345 [trans] 0.431 0.140 -0.779 [rot] -180.00 -50.00 -180.00 [scale] 0.215 0.160 0.270 [vis] 3 [mat] piede [name] hind paw [shad] 1
+*[node] 150 [par] 76 [order] 012345 [trans] 0.473 0.075 -0.743 [rot] -180.00 -50.00 -180.00 [scale] 0.170 0.120 0.235 [vis] 4 [mat] stripe [name] dark sole
+*[node] 151 [par] 53 [order] 012345 [trans] 0.820 0.180 0.100 [rot] -0.00 -0.00 -0.00 [scale] 0.360 0.430 0.390 [vis] 4 [mat] zampe [name] haunch [shad] 1
+*[node] 152 [par] 62 [order] 012345 [trans] 0.780 0.210 0.170 [rot] -3.81 -0.00 180.00 [scale] 0.190 0.250 0.190 [vis] 3 [mat] zampe [name] hind leg
+*[node] 153 [par] 81 [order] 012345 [trans] 0.431 0.140 0.779 [rot] -0.00 -50.00 -0.00 [scale] 0.215 0.160 0.270 [vis] 3 [mat] piede [name] hind paw [shad] 1
+*[node] 154 [par] 81 [order] 012345 [trans] 0.473 0.075 0.743 [rot] -0.00 -50.00 -0.00 [scale] 0.170 0.120 0.235 [vis] 4 [mat] stripe [name] dark sole
+*[node] 155 [par] 70 [order] 012345 [trans] 0.015 -0.673 -0.506 [rot] 93.28 3.92 -174.05 [scale] 0.165 0.255 0.165 [vis] 4 [mat] coat [name] tail [shad] 1
+*[node] 156 [par] 70 [order] 012345 [trans] 0.065 -0.590 -0.762 [rot] 116.17 25.85 -163.71 [scale] 0.160 0.249 0.160 [vis] 4 [mat] dorso [name] tail [shad] 1
+*[node] 157 [par] 70 [order] 012345 [trans] 0.155 -0.405 -0.921 [rot] 31.02 60.62 -57.56 [scale] 0.155 0.243 0.155 [vis] 4 [mat] black [name] tail [shad] 1
+*[node] 158 [par] 70 [order] 012345 [trans] 0.260 -0.193 -0.945 [rot] 24.65 22.46 -28.30 [scale] 0.155 0.224 0.155 [vis] 4 [mat] black [name] tail [shad] 1

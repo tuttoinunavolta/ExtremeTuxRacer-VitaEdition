@@ -1,0 +1,44 @@
+# Please, don't change the idx
+
+*[idx] 0 [trans] APPUIE SUR UN BOUTON
+*[idx] 1 [trans] Jouer une épreuve
+*[idx] 2 [trans] Course libre
+*[idx] 3 [trans] Réglages
+*[idx] 4 [trans] Crédits
+*[idx] 5 [trans] Quitter
+*[idx] 6 [trans] Choisis une épreuve
+*[idx] 7 [trans] Choisis une coupe
+*[idx] 8 [trans] Retour
+*[idx] 9 [trans] Continuer
+*[idx] 10 [trans] Cette coupe est encore verrouillée
+*[idx] 11 [trans] Harengs :
+*[idx] 12 [trans] Temps :
+*[idx] 13 [trans] Fonce !
+*[idx] 14 [trans] secondes
+*[idx] 15 [trans] OK
+*[idx] 16 [trans] Bravo ! La coupe est à toi !
+*[idx] 17 [trans] Tu as atteint le niveau
+*[idx] 18 [trans] Dommage, c'est raté
+*[idx] 19 [trans] Tu n'as plus de vies
+*[idx] 20 [trans] Choisis une piste
+*[idx] 21 [trans] Raté, -1 vie
+*[idx] 22 [trans] Réussi, pas de vie bonus
+*[idx] 23 [trans] Réussi, +1 vie
+*[idx] 24 [trans] Réussi, +2 vies
+*[idx] 25 [trans] Course abandonnée
+*[idx] 26 [trans] Score :
+*[idx] 27 [trans] points
+*[idx] 28 [trans] Annuler
+*[idx] 29 [trans] Chargement
+*[idx] 30 [trans] Patiente...
+*[idx] 31 [trans] Plein écran :
+*[idx] 32 [trans] Résolution :
+*[idx] 33 [trans] Musique
+*[idx] 34 [trans] Effets
+*[idx] 35 [trans] Langue
+*[idx] 36 [trans] Détails :
+*[idx] 37 [trans] Auteur :
+*[idx] 38 [trans] Épreuve :
+*[idx] 39 [trans] Coupe :
+*[idx] 40 [trans] Fin de la course
+*[idx] 43 [trans] Aide

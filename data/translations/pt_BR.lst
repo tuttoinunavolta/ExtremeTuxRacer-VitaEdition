@@ -1,0 +1,44 @@
+# Please, don't change the idx
+
+*[idx] 0 [trans] APERTE UM BOTÃO
+*[idx] 1 [trans] Jogar um evento
+*[idx] 2 [trans] Corrida livre
+*[idx] 3 [trans] Ajustes
+*[idx] 4 [trans] Créditos
+*[idx] 5 [trans] Sair
+*[idx] 6 [trans] Escolha um evento
+*[idx] 7 [trans] Escolha uma copa
+*[idx] 8 [trans] Voltar
+*[idx] 9 [trans] Continuar
+*[idx] 10 [trans] Copa ainda bloqueada
+*[idx] 11 [trans] Arenques:
+*[idx] 12 [trans] Tempo:
+*[idx] 13 [trans] Vai!
+*[idx] 14 [trans] segundos
+*[idx] 15 [trans] OK
+*[idx] 16 [trans] Parabéns! A copa é sua!
+*[idx] 17 [trans] Você chegou ao nível
+*[idx] 18 [trans] Que pena, não passou
+*[idx] 19 [trans] Acabaram as vidas
+*[idx] 20 [trans] Escolha uma pista
+*[idx] 21 [trans] Falhou, -1 vida
+*[idx] 22 [trans] Passou, sem vida extra
+*[idx] 23 [trans] Passou, +1 vida
+*[idx] 24 [trans] Passou, +2 vidas
+*[idx] 25 [trans] Corrida abandonada
+*[idx] 26 [trans] Pontos:
+*[idx] 27 [trans] pontos
+*[idx] 28 [trans] Cancelar
+*[idx] 29 [trans] Carregando
+*[idx] 30 [trans] Aguarde...
+*[idx] 31 [trans] Tela cheia:
+*[idx] 32 [trans] Resolução:
+*[idx] 33 [trans] Música
+*[idx] 34 [trans] Efeitos
+*[idx] 35 [trans] Idioma
+*[idx] 36 [trans] Detalhes:
+*[idx] 37 [trans] Autor:
+*[idx] 38 [trans] Evento:
+*[idx] 39 [trans] Copa:
+*[idx] 40 [trans] Fim da corrida
+*[idx] 43 [trans] Ajuda

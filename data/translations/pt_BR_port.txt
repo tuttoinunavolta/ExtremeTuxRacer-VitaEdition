@@ -1,0 +1,206 @@
+# inglese<TAB>italiano<TAB>traduzione (italiano vuoto = nomi e descrizioni delle gare)
+Loading resources,	Caricamento in corso,	Carregando,
+please wait ...	attendi...	aguarde...
+Select your player name	Scegli il giocatore	Escolha seu jogador
+Select a character	Scegli il personaggio	Escolha um personagem
+Light	Luce	Luz
+Snow	Neve	Neve
+Wind	Vento	Vento
+Mirror	Specchio	Espelho
+Random	Casuale	Aleatório
+Time of day and sky:	Orario e cielo:	Hora do dia e céu:
+sunny, cloudy,	sole, nuvole,	sol, nublado,
+evening or night.	sera o notte.	entardecer ou noite.
+Snowfall during the race.	Nevicata durante la gara.	Neve durante a corrida.
+Heavy snow makes it	Se è fitta si vede	Neve forte atrapalha
+harder to see.	peggio la pista.	a sua visão.
+Wind pushes you	Il vento ti spinge	O vento te empurra
+while you race:	mentre corri: più è	durante a corrida:
+the stronger, the more.	forte, più ti sposta.	quanto mais forte, mais empurra.
+Mirrored course:	Pista a specchio:	Pista espelhada:
+left turns become	le curve a sinistra	curva à esquerda vira
+right turns.	diventano curve a destra.	curva à direita.
+Light, snow, wind and	Luce, neve, vento e	Luz, neve, vento e
+mirror are picked at	pista a specchio:	espelho são sorteados
+random at the start.	a caso al via.	na hora da largada.
+Author: 	Autore: 	Autor: 
+Author:  	Autore:  	Autor:  
+Event	Evento	Evento
+Cup	Coppa	Copa
+ races, one after another:	 gare, una dopo l'altra:	 corridas, uma após outra:
+Highscore list	Classifica	Recordes
+No entries for this race	Nessun record per questa pista	Ainda não há recordes
+  herrings	  aringhe	  arenques
+Back: X, circle or touch	Indietro: X, cerchio o touch	Voltar: X, círculo ou toque
+Back: circle or touch	Indietro: cerchio o touch	Voltar: círculo ou toque
+Extra characters	Personaggi extra	Personagens extras
+On	Sì	Sim
+Off	No	Não
+Save	Salva	Salvar
+Up/down: select    Left/right: change    X: save    O: cancel	Su/giù: scegli    Sinistra/destra: cambia    X: salva    O: annulla	Cima/baixo: escolher    Esq/dir: mudar    X: salvar    O: cancelar
+Up/down: select    Left/right: change	Su/giù: scegli    Sinistra/destra: cambia	Cima/baixo: escolher    Esq/dir: mudar
+Paused	Pausa	Pausa
+Resume	Riprendi	Continuar
+How to play	Come si gioca	Como jogar
+Abandon race	Abbandona gara	Sair da corrida
+Level	Livello	Nível
+Herring	Aringhe	Arenques
+Time (s)	Tempo (s)	Tempo (s)
+Score:  	Punteggio:  	Pontos:  
+Herring:  	Aringhe:  	Arenques:  
+Time:  	Tempo:  	Tempo:  
+Path length:  	Distanza:  	Distância:  
+Average speed:  	Velocità media:  	Velocidade média:  
+Position 	Posizione 	Posição 
+ in highscore list	 in classifica	 nos recordes
+Sunny	Sole	Sol
+Cloudy	Nuvole	Nublado
+Evening	Sera	Entardecer
+Night	Notte	Noite
+None	Nessuna	Nenhuma
+Light	Leggera	Fraca
+Medium	Media	Média
+Heavy	Fitta	Forte
+None	Nessuno	Nenhum
+Light	Debole	Fraco
+Medium	Medio	Médio
+Strong	Forte	Forte
+Steer	Sterza	Vire
+left stick, D-pad or tilt the console	levetta, frecce o giroscopio	analógico, direcionais ou giroscópio
+Push	Spingi	Acelere
+stick or D-pad up	levetta o freccia in su	analógico ou direcional: cima
+Brake	Frena	Freie
+stick or D-pad down	levetta o freccia in giù	analógico ou direcional: baixo
+Jump	Salta	Pule
+hold X, then release	tieni premuto X e rilascia	segure X e solte
+Tricks in the air	Acrobazie in volo	Manobras no ar
+Square + stick, D-pad or tilt	Quadrato + levetta, frecce, giroscopio	Quadrado + analógico, direcionais ou giro
+Pause	Pausa	Pausa
+START	START	START
+SELECT	SELECT	SELECT
+Show FPS	Mostra FPS	Mostrar FPS
+Triangle	Triangolo	Triângulo
+In menus	Nei menu	Nos menus
+stick or D-pad, X ok, O back, touch	levetta o frecce, X ok, O indietro, touch	alavanca ou direcionais, X ok, O volta, toque
+Achievements	Obiettivi	Conquistas
+Achievement unlocked: 	Obiettivo sbloccato: 	Conquista desbloqueada: 
+First descent	Prima discesa	Primeira descida
+Feast	Scorpacciata	Banquete
+Great fisher	Gran pescatore	Grande pescador
+Canadian champion	Campione del Canada	Campeão do Canadá
+Swiss champion	Campione di Svizzera	Campeão da Suíça
+Acrobat	Acrobata	Acrobata
+Lightning	Saetta	Relâmpago
+Into the blizzard	Nella bufera	Na nevasca
+Through the mirror	Attraverso lo specchio	Através do espelho
+Explorer	Esploratore	Explorador
+Globetrotter	Giramondo	Volta ao mundo
+Secret friends	Amici segreti	Amigos secretos
+Finish a race	Arriva al traguardo	Termine uma corrida
+50 herring in one race	50 aringhe in una gara	50 arenques em uma corrida
+1000 herring in total	1000 aringhe in totale	1000 arenques no total
+Win the Canadian Cup	Vinci la Coppa del Canada	Vença a Copa do Canadá
+Win the Swiss Cup	Vinci la Coppa Svizzera	Vença a Copa da Suíça
+3 tricks in one race	3 acrobazie in una gara	3 manobras em uma corrida
+Average 75 km/h or more	Media di almeno 75 km/h	Média de 75 km/h ou mais
+Finish in heavy snow	Arriva al traguardo con la neve fitta	Termine com neve forte
+Finish a mirrored course	Finisci una pista a specchio	Termine uma pista espelhada
+Finish 10 different courses	Finisci 10 piste diverse	Termine 10 pistas diferentes
+Finish 30 different courses	Finisci 30 piste diverse	Termine 30 pistas diferentes
+Race with Pablo, Kirby and Esli	Gareggia nei panni di Pablo, Kirby ed Esli	Corra com Pablo, Kirby e Esli
+unknown		desconhecido
+Canadian Cup		Copa do Canadá
+Swiss Cup		Copa da Suíça
+Tux Racer Classics		Clássicos do Tux Racer
+Bunny Hill		Morro dos Coelhos
+Twisty Slope		Ladeira Sinuosa
+Bumpy Ride		Descida Esburacada
+Explore The Mountains		Explore as Montanhas
+Frozen Lakes		Lagos Congelados
+Challenge One		Primeiro Desafio
+The Downhill Fear		O Medo da Descida
+In Search Of Vodka		Em Busca da Vodca
+Hippo Run		Corrida do Hipopótamo
+Who Says Penguins Can't Fly?		Quem Disse que Pinguim Não Voa?
+Quiet River		Rio Tranquilo
+Frozen River		Rio Congelado
+Secret Valleys		Vales Secretos
+The Chinese Wall		A Muralha da China
+Wild Mountains		Montanhas Selvagens
+Keep Your Country Tidy		Mantenha Seu País Limpo
+In The Search Of the Holy Grail		Em Busca do Santo Graal
+Milos Castle		Castelo de Milos
+Path of Daggers		Caminho das Adagas
+This Means Something		Isso Significa Algo
+Tux At Home		Tux em Casa
+Chragi's Gagiwaetter		Gagiwaetter do Chragi
+Bronze Set		Conjunto Bronze
+Come Peces		Papa-Peixes
+Desperation		Desespero
+El Reto		O Desafio
+Follow the White Rabbit		Siga o Coelho Branco
+60 herrings half pipe		Halfpipe dos 60 Arenques
+I Like Spike		Eu Curto Espinhos
+Inception		A Origem
+Maze		Labirinto
+Penguin's Day		O Dia do Pinguim
+Pygoscelis adeliae		Pygoscelis adeliae
+Rock'n'Roll		Rock'n'Roll
+Slide or Fly		Deslize ou Voe
+Snow Run 1		Corrida na Neve 1
+Snow Run 2		Corrida na Neve 2
+The Long Ride		A Longa Descida
+Touch the Moon		Toque a Lua
+Touristic Ride		Passeio Turístico
+TuXway		TuXway
+Twists		Curvas
+Tux's Wild Ride		A Descida Radical do Tux
+Wild West Chute Out		Tobogã do Velho Oeste
+A long way to the end of the world.		Um longo caminho até o fim do mundo.
+Let's start out easy, just collect the herring in the time limit and you'll be fine. The best part is that you don't have to use those stupid T-bar lifts.		Vamos começar fácil: é só pegar os arenques dentro do tempo. E o melhor: nada daqueles tele-esquis chatos.
+Tight twists make grabbing herring difficult.  Hard turns and not too much braking will lead you to victory.		Curvas fechadas, arenques difíceis. Vire com vontade, freie pouco e a vitória é sua.
+This hill has a series of ramps to tackle.  Be sure to line yourself up before getting airborne.		Este morro tem várias rampas. Alinhe-se antes de sair voando.
+If you don't reach time and herring try to find another way through the mountains.		Faltou tempo ou arenque? Procure outro caminho pelas montanhas.
+A cold, silent world of rocks and ice. Regard your speed when you cross the lakes.		Um mundo frio e silencioso de pedra e gelo. Cuidado com a velocidade nos lagos.
+A dangerous path along the mountains. Try to catch more than 60 herrings. It is possible!		Um caminho perigoso nas montanhas. Tente pegar mais de 60 arenques. Dá sim!
+Downward the hill, sliding and jumping ...		Morro abaixo, deslizando e pulando...
+A course with a bit of everything; bumpy ice, fast trenches, jumps, tree dodging and more. Hope you enjoy.		Um pouco de tudo: gelo irregular, canaletas rápidas, saltos, árvores para desviar e mais. Divirta-se.
+The author says: This is a fast course that makes you think. There are three major sections to the course. The first is a twisty ride over hills and ice. The second is up on top, and the third is the fastest part of all.		O autor diz: uma pista rápida que faz pensar. São três partes: a primeira é sinuosa, entre morros e gelo, a segunda é lá no alto e a terceira é a mais rápida de todas.
+A fast and stupid course but lot of people like it.		Uma pista rápida e doida que muita gente curte.
+This one is willingly a very fast and technical ride. Keeping the pace and getting all the herrings will be quite tricky (yes, it _is_ possible) and it's easier to "fall" of the frozen river than to come back on it.		Uma descida muito rápida e técnica. Manter o ritmo e pegar todos os arenques é difícil (mas dá). Cair do rio é fácil, voltar não.
+Keep your speed down to collect herring. If you rush you will hit the finish before you know it.		Vá com calma para pegar os arenques. Na pressa, a chegada aparece antes que você perceba.
+Hidden places, some of them not easy to discover. There are 10 groups of dead trees - try to find them.		Lugares escondidos, alguns bem difíceis de achar. São 10 grupos de árvores secas: encontre todos.
+Try to keep the top of the wall. In the case of falling down you need to find a ramp to jump back on the wall.		Tente ficar no alto da muralha. Se cair, ache uma rampa para subir de novo.
+Cleft mountains of ice and snow - bizarre and dangerous. If you like climbing you are encouraged to quit the paths. But be careful!		Montanhas rachadas de gelo e neve, estranhas e perigosas. Curte escalar? Saia da trilha, mas cuidado!
+Your task is to find the grail, and near the grail there are many herrings. Warning, it's extremely difficult to find the right path and the jumping ramps.		Ache o Graal: perto dele tem muito arenque. Aviso: achar o caminho certo e as rampas é bem difícil.
+The course starts out with raised icy paths that are difficult to stay on. Keep your speed down to get those herring, but speed up to make those jumps. If you're lined up just right, get ready for a jump.		A pista começa em trilhas de gelo no alto, onde é difícil se manter. Vá devagar para pegar os arenques e acelere para saltar. Bem alinhado? Lá vem o salto.
+Big spikes may prove to be the least of your worries on this course. Multiple paths allow you to take low or high roads, each with their own challenges.		Os espinhos gigantes talvez sejam o menor problema. Dá para ir por cima ou por baixo, cada caminho com seu desafio.
+One of the most popular courses from Bellyrub webpage		Uma das pistas mais populares do site Bellyrub.
+Ok, you can take the corridor on the right, the fastest and shortest way. But if you want to catch some herrings, you must enter the labyrinth of rooms on the left.		Você pode ir pelo corredor da direita, o caminho mais curto e rápido. Mas se quiser arenques, entre no labirinto de salas à esquerda.
+The author says: a wicked course, wicked, wicked and very wicked indeed! Beginners stay home!		O autor diz: uma pista malvada, malvada, muito, muito malvada! Novato, fique em casa!
+Circle: back to player	Cerchio: torna alla scelta di	Círculo: voltar à escolha
+and character select	giocatore e personaggio	de jogador e personagem
+Gyro controls	Giroscopio	Giroscópio
+You get	Ottieni	Você ganha
++1 life	+1 vita	+1 vida
++2 lives	+2 vite	+2 vidas
+Your rating:	Il tuo voto:	Sua nota:
+Quit the race	Abbandona la gara	Sair da corrida
+Leave the cup?	Lasciare la coppa?	Sair da copa?
+If you leave now, you lose	Se esci adesso, perdi	Se sair agora, você perde
+your progress in this cup.	i progressi di questa coppa.	o progresso nesta copa.
+Stay	Resta	Ficar
+Leave	Esci	Sair
+X: next    O: back	X: avanti    O: indietro	X: avançar    O: voltar
+Pass	Superata	Passou
+Locked character	Personaggio bloccato	Personagem bloqueado
+Champion Tux	Tux Campione	Tux Campeão
+Unbeatable Tux	Tux Imbattibile	Tux Imbatível
+Golden Tux	Tux Dorato	Tux Dourado
+Character unlocked: 	Personaggio sbloccato: 	Personagem desbloqueado: 
+Characters unlocked: 	Personaggi sbloccati: 	Personagens desbloqueados: 
+To see it, turn on Extra characters in Settings	Per vederlo, attiva i Personaggi extra in Impostazioni	Para ver, ative os Personagens extras em Ajustes
+To see them, turn on Extra characters in Settings	Per vederli, attiva i Personaggi extra in Impostazioni	Para ver, ative os Personagens extras em Ajustes
+  pts	  pts	  pts
+  km/h	  km/h	  km/h
+Press X to continue	Premi X per proseguire	Aperte X para continuar

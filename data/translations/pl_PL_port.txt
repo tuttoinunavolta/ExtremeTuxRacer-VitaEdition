@@ -1,0 +1,206 @@
+# inglese<TAB>italiano<TAB>traduzione (italiano vuoto = nomi e descrizioni delle gare)
+Loading resources,	Caricamento in corso,	Wczytywanie,
+please wait ...	attendi...	czekaj...
+Select your player name	Scegli il giocatore	Wybierz gracza
+Select a character	Scegli il personaggio	Wybierz postać
+Light	Luce	Światło
+Snow	Neve	Śnieg
+Wind	Vento	Wiatr
+Mirror	Specchio	Lustro
+Random	Casuale	Losowo
+Time of day and sky:	Orario e cielo:	Pora dnia i niebo:
+sunny, cloudy,	sole, nuvole,	słońce, chmury,
+evening or night.	sera o notte.	wieczór albo noc.
+Snowfall during the race.	Nevicata durante la gara.	Śnieg pada w wyścigu.
+Heavy snow makes it	Se è fitta si vede	W gęstym śniegu
+harder to see.	peggio la pista.	widzisz mniej.
+Wind pushes you	Il vento ti spinge	Wiatr cię spycha,
+while you race:	mentre corri: più è	gdy jedziesz:
+the stronger, the more.	forte, più ti sposta.	im silniejszy, tym bardziej.
+Mirrored course:	Pista a specchio:	Trasa lustrzana:
+left turns become	le curve a sinistra	zakręty w lewo stają
+right turns.	diventano curve a destra.	się zakrętami w prawo.
+Light, snow, wind and	Luce, neve, vento e	Światło, śnieg, wiatr
+mirror are picked at	pista a specchio:	i tryb lustrzany losują
+random at the start.	a caso al via.	się na starcie.
+Author: 	Autore: 	Autor: 
+Author:  	Autore:  	Autor:  
+Event	Evento	Turniej
+Cup	Coppa	Puchar
+ races, one after another:	 gare, una dopo l'altra:	 wyścigi, jeden po drugim:
+Highscore list	Classifica	Najlepsze wyniki
+No entries for this race	Nessun record per questa pista	Na tej trasie nie ma jeszcze wyników
+  herrings	  aringhe	  śledzi
+Back: X, circle or touch	Indietro: X, cerchio o touch	Wstecz: X, kółko lub dotyk
+Back: circle or touch	Indietro: cerchio o touch	Wstecz: kółko lub dotyk
+Extra characters	Personaggi extra	Dodatkowe postacie
+On	Sì	Wł.
+Off	No	Wył.
+Save	Salva	Zapisz
+Up/down: select    Left/right: change    X: save    O: cancel	Su/giù: scegli    Sinistra/destra: cambia    X: salva    O: annulla	Góra/dół: wybór    Lewo/prawo: zmiana    X: zapisz    O: anuluj
+Up/down: select    Left/right: change	Su/giù: scegli    Sinistra/destra: cambia	Góra/dół: wybór    Lewo/prawo: zmiana
+Paused	Pausa	Pauza
+Resume	Riprendi	Wznów
+How to play	Come si gioca	Jak grać
+Abandon race	Abbandona gara	Przerwij wyścig
+Level	Livello	Poziom
+Herring	Aringhe	Śledzie
+Time (s)	Tempo (s)	Czas (s)
+Score:  	Punteggio:  	Wynik:  
+Herring:  	Aringhe:  	Śledzie:  
+Time:  	Tempo:  	Czas:  
+Path length:  	Distanza:  	Dystans:  
+Average speed:  	Velocità media:  	Śr. prędkość:  
+Position 	Posizione 	Miejsce 
+ in highscore list	 in classifica	 w rankingu
+Sunny	Sole	Słońce
+Cloudy	Nuvole	Chmury
+Evening	Sera	Wieczór
+Night	Notte	Noc
+None	Nessuna	Brak
+Light	Leggera	Lekki
+Medium	Media	Średni
+Heavy	Fitta	Gęsty
+None	Nessuno	Brak
+Light	Debole	Słaby
+Medium	Medio	Średni
+Strong	Forte	Silny
+Steer	Sterza	Skręcaj
+left stick, D-pad or tilt the console	levetta, frecce o giroscopio	gałka, krzyżak lub przechylanie konsoli
+Push	Spingi	Pędź
+stick or D-pad up	levetta o freccia in su	gałka lub krzyżak w górę
+Brake	Frena	Hamuj
+stick or D-pad down	levetta o freccia in giù	gałka lub krzyżak w dół
+Jump	Salta	Skacz
+hold X, then release	tieni premuto X e rilascia	przytrzymaj X i puść
+Tricks in the air	Acrobazie in volo	Triki w powietrzu
+Square + stick, D-pad or tilt	Quadrato + levetta, frecce, giroscopio	Kwadrat + gałka, krzyżak lub przechył
+Pause	Pausa	Pauza
+START	START	START
+SELECT	SELECT	SELECT
+Show FPS	Mostra FPS	Pokaż FPS
+Triangle	Triangolo	Trójkąt
+In menus	Nei menu	W menu
+stick or D-pad, X ok, O back, touch	levetta o frecce, X ok, O indietro, touch	gałka/krzyżak, X OK, O wstecz, dotyk
+Achievements	Obiettivi	Osiągnięcia
+Achievement unlocked: 	Obiettivo sbloccato: 	Masz osiągnięcie: 
+First descent	Prima discesa	Pierwszy zjazd
+Feast	Scorpacciata	Wyżerka
+Great fisher	Gran pescatore	Mistrz połowu
+Canadian champion	Campione del Canada	Mistrz Kanady
+Swiss champion	Campione di Svizzera	Mistrz Szwajcarii
+Acrobat	Acrobata	Akrobata
+Lightning	Saetta	Błyskawica
+Into the blizzard	Nella bufera	Prosto w zamieć
+Through the mirror	Attraverso lo specchio	Po drugiej stronie lustra
+Explorer	Esploratore	Odkrywca
+Globetrotter	Giramondo	Obieżyświat
+Secret friends	Amici segreti	Tajni przyjaciele
+Finish a race	Arriva al traguardo	Ukończ wyścig
+50 herring in one race	50 aringhe in una gara	50 śledzi w jednym wyścigu
+1000 herring in total	1000 aringhe in totale	1000 śledzi łącznie
+Win the Canadian Cup	Vinci la Coppa del Canada	Wygraj Puchar Kanady
+Win the Swiss Cup	Vinci la Coppa Svizzera	Wygraj Puchar Szwajcarii
+3 tricks in one race	3 acrobazie in una gara	3 triki w jednym wyścigu
+Average 75 km/h or more	Media di almeno 75 km/h	Średnio 75 km/h lub więcej
+Finish in heavy snow	Arriva al traguardo con la neve fitta	Meta w gęstym śniegu
+Finish a mirrored course	Finisci una pista a specchio	Ukończ trasę lustrzaną
+Finish 10 different courses	Finisci 10 piste diverse	Ukończ 10 różnych tras
+Finish 30 different courses	Finisci 30 piste diverse	Ukończ 30 różnych tras
+Race with Pablo, Kirby and Esli	Gareggia nei panni di Pablo, Kirby ed Esli	Pojedź jako Pablo, Kirby i Esli
+unknown		nieznany
+Canadian Cup		Puchar Kanady
+Swiss Cup		Puchar Szwajcarii
+Tux Racer Classics		Klasyki Tux Racera
+Bunny Hill		Zajęcza Górka
+Twisty Slope		Kręty stok
+Bumpy Ride		Jazda po wybojach
+Explore The Mountains		Odkryj góry
+Frozen Lakes		Zamarznięte jeziora
+Challenge One		Pierwsze wyzwanie
+The Downhill Fear		Strach przed zjazdem
+In Search Of Vodka		W poszukiwaniu wódki
+Hippo Run		Hipopotamowy tor
+Who Says Penguins Can't Fly?		Kto mówi, że pingwiny nie latają?
+Quiet River		Cicha rzeka
+Frozen River		Zamarznięta rzeka
+Secret Valleys		Sekretne doliny
+The Chinese Wall		Wielki Mur Chiński
+Wild Mountains		Dzikie góry
+Keep Your Country Tidy		Nie śmieć w swoim kraju
+In The Search Of the Holy Grail		W poszukiwaniu Świętego Graala
+Milos Castle		Zamek Milosa
+Path of Daggers		Szlak sztyletów
+This Means Something		To coś znaczy
+Tux At Home		Tux w domu
+Chragi's Gagiwaetter		Gagiwaetter Chragiego
+Bronze Set		Zestaw brązowy
+Come Peces		Rybożerca
+Desperation		Desperacja
+El Reto		Wyzwanie
+Follow the White Rabbit		Za białym królikiem
+60 herrings half pipe		Halfpipe na 60 śledzi
+I Like Spike		Lubię kolce
+Inception		Incepcja
+Maze		Labirynt
+Penguin's Day		Dzień pingwina
+Pygoscelis adeliae		Pygoscelis adeliae
+Rock'n'Roll		Rock'n'Roll
+Slide or Fly		Ślizg albo lot
+Snow Run 1		Śnieżny zjazd 1
+Snow Run 2		Śnieżny zjazd 2
+The Long Ride		Długa jazda
+Touch the Moon		Dotknij Księżyca
+Touristic Ride		Wycieczka
+TuXway		TuXway
+Twists		Zakrętasy
+Tux's Wild Ride		Dzika jazda Tuxa
+Wild West Chute Out		Westernowy zjazd
+A long way to the end of the world.		Długa droga na koniec świata.
+Let's start out easy, just collect the herring in the time limit and you'll be fine. The best part is that you don't have to use those stupid T-bar lifts.		Na początek na luzie: zbierz śledzie, zanim minie czas, i gotowe. A najlepsze: żadnych głupich orczyków!
+Tight twists make grabbing herring difficult.  Hard turns and not too much braking will lead you to victory.		Przy ciasnych zakrętach trudno łapać śledzie.  Skręcaj ostro, hamuj mało, a wygrasz.
+This hill has a series of ramps to tackle.  Be sure to line yourself up before getting airborne.		Na tym stoku czeka cię seria skoczni.  Ustaw się dobrze, zanim się wybijesz.
+If you don't reach time and herring try to find another way through the mountains.		Brakuje ci czasu albo śledzi? Poszukaj innej drogi przez góry.
+A cold, silent world of rocks and ice. Regard your speed when you cross the lakes.		Zimny, cichy świat skał i lodu. Na jeziorach uważaj na prędkość.
+A dangerous path along the mountains. Try to catch more than 60 herrings. It is possible!		Niebezpieczna ścieżka w górach. Złapiesz ponad 60 śledzi? Da się!
+Downward the hill, sliding and jumping ...		W dół stoku, ślizgiem i skokami ...
+A course with a bit of everything; bumpy ice, fast trenches, jumps, tree dodging and more. Hope you enjoy.		Trasa ze wszystkim po trochu: wyboisty lód, szybkie rynny, skoki, omijanie drzew i nie tylko. Miłej zabawy.
+The author says: This is a fast course that makes you think. There are three major sections to the course. The first is a twisty ride over hills and ice. The second is up on top, and the third is the fastest part of all.		Autor mówi: szybka trasa, na której trzeba myśleć. Ma trzy części. Najpierw kręta jazda po pagórkach i lodzie, potem góra, a trzecia jest najszybsza.
+A fast and stupid course but lot of people like it.		Szybka, głupia trasa, którą wielu lubi.
+This one is willingly a very fast and technical ride. Keeping the pace and getting all the herrings will be quite tricky (yes, it _is_ possible) and it's easier to "fall" of the frozen river than to come back on it.		Celowo bardzo szybka i techniczna jazda. Trzymać tempo i zebrać wszystkie śledzie to sztuka (ale się da). Z zamarzniętej rzeki łatwo wypaść, a wrócić trudniej.
+Keep your speed down to collect herring. If you rush you will hit the finish before you know it.		Nie pędź, to nazbierasz śledzi. Jak się rozpędzisz, meta będzie, zanim się obejrzysz.
+Hidden places, some of them not easy to discover. There are 10 groups of dead trees - try to find them.		Ukryte miejsca, niektóre nie tak łatwo znaleźć. Jest 10 grup martwych drzew: wytrop je.
+Try to keep the top of the wall. In the case of falling down you need to find a ramp to jump back on the wall.		Utrzymaj się na szczycie muru. Jak spadniesz, znajdź skocznię, żeby na niego wrócić.
+Cleft mountains of ice and snow - bizarre and dangerous. If you like climbing you are encouraged to quit the paths. But be careful!		Poszarpane góry z lodu i śniegu, dziwne i groźne. Lubisz się wspinać? To zjedź ze ścieżki, ale uważaj!
+Your task is to find the grail, and near the grail there are many herrings. Warning, it's extremely difficult to find the right path and the jumping ramps.		Znajdź Graala, obok niego jest mnóstwo śledzi. Uwaga: właściwą drogę i skocznie bardzo trudno znaleźć.
+The course starts out with raised icy paths that are difficult to stay on. Keep your speed down to get those herring, but speed up to make those jumps. If you're lined up just right, get ready for a jump.		Zaczynasz na wysokich, lodowych ścieżkach, z których łatwo spaść. Zwolnij po śledzie, przyspiesz na skoki. Dobry najazd? Szykuj się do skoku.
+Big spikes may prove to be the least of your worries on this course. Multiple paths allow you to take low or high roads, each with their own challenges.		Wielkie kolce mogą być tu twoim najmniejszym problemem. Jedź górą albo dołem, każda droga ma swoje pułapki.
+One of the most popular courses from Bellyrub webpage		Jedna z najpopularniejszych tras ze strony Bellyrub.
+Ok, you can take the corridor on the right, the fastest and shortest way. But if you want to catch some herrings, you must enter the labyrinth of rooms on the left.		Możesz jechać korytarzem po prawej, najkrócej i najszybciej. Ale jak chcesz śledzi, wjedź w labirynt sal po lewej.
+The author says: a wicked course, wicked, wicked and very wicked indeed! Beginners stay home!		Autor mówi: wredna trasa, wredna, wredna i naprawdę bardzo wredna! Żółtodziobie, zostań w domu!
+Circle: back to player	Cerchio: torna alla scelta di	Kółko: wróć do wyboru
+and character select	giocatore e personaggio	gracza i postaci
+Gyro controls	Giroscopio	Żyroskop
+You get	Ottieni	Nagroda:
++1 life	+1 vita	+1 życie
++2 lives	+2 vite	+2 życia
+Your rating:	Il tuo voto:	Twoja ocena:
+Quit the race	Abbandona la gara	Przerwij
+Leave the cup?	Lasciare la coppa?	Opuścić puchar?
+If you leave now, you lose	Se esci adesso, perdi	Jak teraz wyjdziesz, stracisz
+your progress in this cup.	i progressi di questa coppa.	postępy w tym pucharze.
+Stay	Resta	Zostań
+Leave	Esci	Wyjdź
+X: next    O: back	X: avanti    O: indietro	X: dalej    O: wstecz
+Pass	Superata	Zaliczone
+Locked character	Personaggio bloccato	Postać zablokowana
+Champion Tux	Tux Campione	Tux Mistrz
+Unbeatable Tux	Tux Imbattibile	Niepokonany Tux
+Golden Tux	Tux Dorato	Złoty Tux
+Character unlocked: 	Personaggio sbloccato: 	Nowa postać: 
+Characters unlocked: 	Personaggi sbloccati: 	Nowe postacie: 
+To see it, turn on Extra characters in Settings	Per vederlo, attiva i Personaggi extra in Impostazioni	Włącz dodatkowe postacie w Opcjach
+To see them, turn on Extra characters in Settings	Per vederli, attiva i Personaggi extra in Impostazioni	Włącz dodatkowe postacie w Opcjach
+  pts	  pts	  pkt
+  km/h	  km/h	  km/h
+Press X to continue	Premi X per proseguire	Naciśnij X, by iść dalej

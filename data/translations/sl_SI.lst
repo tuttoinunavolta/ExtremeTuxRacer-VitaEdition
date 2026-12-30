@@ -1,0 +1,44 @@
+# Please, don't change the idx
+
+*[idx] 0 [trans] PRITISNI GUMB
+*[idx] 1 [trans] Igraj turnir
+*[idx] 2 [trans] Prosta dirka
+*[idx] 3 [trans] Nastavitve
+*[idx] 4 [trans] Zasluge
+*[idx] 5 [trans] Izhod
+*[idx] 6 [trans] Izberi turnir
+*[idx] 7 [trans] Izberi pokal
+*[idx] 8 [trans] Nazaj
+*[idx] 9 [trans] Naprej
+*[idx] 10 [trans] Ta pokal je še zaklenjen
+*[idx] 11 [trans] Slaniki:
+*[idx] 12 [trans] Čas:
+*[idx] 13 [trans] Štart!
+*[idx] 14 [trans] s
+*[idx] 15 [trans] OK
+*[idx] 16 [trans] Bravo! Pokal je tvoj!
+*[idx] 17 [trans] Tvoja nova stopnja:
+*[idx] 18 [trans] Škoda, ni ti uspelo
+*[idx] 19 [trans] Nimaš več življenj
+*[idx] 20 [trans] Izberi progo
+*[idx] 21 [trans] Neuspeh, -1 življenje
+*[idx] 22 [trans] Opravljeno, brez bonusa
+*[idx] 23 [trans] Opravljeno, +1 življenje
+*[idx] 24 [trans] Opravljeno, +2 življenji
+*[idx] 25 [trans] Dirka prekinjena
+*[idx] 26 [trans] Rezultat:
+*[idx] 27 [trans] točk
+*[idx] 28 [trans] Prekliči
+*[idx] 29 [trans] Nalaganje
+*[idx] 30 [trans] Počakaj ...
+*[idx] 31 [trans] Celoten zaslon:
+*[idx] 32 [trans] Ločljivost:
+*[idx] 33 [trans] Glasba
+*[idx] 34 [trans] Zvoki
+*[idx] 35 [trans] Jezik
+*[idx] 36 [trans] Podrobnosti:
+*[idx] 37 [trans] Avtor:
+*[idx] 38 [trans] Turnir:
+*[idx] 39 [trans] Pokal:
+*[idx] 40 [trans] Konec dirke
+*[idx] 43 [trans] Pomoč

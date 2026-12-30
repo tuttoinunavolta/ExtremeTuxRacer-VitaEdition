@@ -1,0 +1,44 @@
+# Please, don't change the idx
+
+*[idx] 0 [trans] NACIŚNIJ PRZYCISK
+*[idx] 1 [trans] Zagraj turniej
+*[idx] 2 [trans] Swobodny wyścig
+*[idx] 3 [trans] Opcje
+*[idx] 4 [trans] Autorzy
+*[idx] 5 [trans] Wyjdź
+*[idx] 6 [trans] Wybierz turniej
+*[idx] 7 [trans] Wybierz puchar
+*[idx] 8 [trans] Wstecz
+*[idx] 9 [trans] Dalej
+*[idx] 10 [trans] Ten puchar jest jeszcze zablokowany
+*[idx] 11 [trans] Śledzie:
+*[idx] 12 [trans] Czas:
+*[idx] 13 [trans] Start!
+*[idx] 14 [trans] s
+*[idx] 15 [trans] OK
+*[idx] 16 [trans] Super! Puchar jest twój!
+*[idx] 17 [trans] Masz teraz poziom
+*[idx] 18 [trans] Szkoda, nie udało się
+*[idx] 19 [trans] Brak żyć
+*[idx] 20 [trans] Wybierz trasę
+*[idx] 21 [trans] Nieudane, -1 życie
+*[idx] 22 [trans] Zaliczone, bez bonusu
+*[idx] 23 [trans] Zaliczone, +1 życie
+*[idx] 24 [trans] Zaliczone, +2 życia
+*[idx] 25 [trans] Wyścig przerwany
+*[idx] 26 [trans] Wynik:
+*[idx] 27 [trans] pkt
+*[idx] 28 [trans] Anuluj
+*[idx] 29 [trans] Ładowanie
+*[idx] 30 [trans] Czekaj...
+*[idx] 31 [trans] Pełny ekran:
+*[idx] 32 [trans] Rozdzielczość:
+*[idx] 33 [trans] Muzyka
+*[idx] 34 [trans] Efekty
+*[idx] 35 [trans] Język
+*[idx] 36 [trans] Detale:
+*[idx] 37 [trans] Autor:
+*[idx] 38 [trans] Turniej:
+*[idx] 39 [trans] Puchar:
+*[idx] 40 [trans] Koniec wyścigu
+*[idx] 43 [trans] Pomoc

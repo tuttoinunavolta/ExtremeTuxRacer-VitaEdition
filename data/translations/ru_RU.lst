@@ -1,0 +1,44 @@
+# Please, don't change the idx
+
+*[idx] 0 [trans] НАЖМИ ЛЮБУЮ КНОПКУ
+*[idx] 1 [trans] Участвовать в турнире
+*[idx] 2 [trans] Свободная гонка
+*[idx] 3 [trans] Настройки
+*[idx] 4 [trans] Авторы
+*[idx] 5 [trans] Выход
+*[idx] 6 [trans] Выбери турнир
+*[idx] 7 [trans] Выбери кубок
+*[idx] 8 [trans] Назад
+*[idx] 9 [trans] Далее
+*[idx] 10 [trans] Этот кубок пока недоступен
+*[idx] 11 [trans] Сельдь:
+*[idx] 12 [trans] Время:
+*[idx] 13 [trans] Старт!
+*[idx] 14 [trans] сек.
+*[idx] 15 [trans] OK
+*[idx] 16 [trans] Ура! Кубок твой!
+*[idx] 17 [trans] Новый уровень:
+*[idx] 18 [trans] Увы, пройти не удалось
+*[idx] 19 [trans] Жизней не осталось
+*[idx] 20 [trans] Выбери трассу
+*[idx] 21 [trans] Неудача, -1 жизнь
+*[idx] 22 [trans] Пройдено, без доп. жизни
+*[idx] 23 [trans] Пройдено, +1 жизнь
+*[idx] 24 [trans] Пройдено, +2 жизни
+*[idx] 25 [trans] Гонка прервана
+*[idx] 26 [trans] Очки:
+*[idx] 27 [trans] очк.
+*[idx] 28 [trans] Отмена
+*[idx] 29 [trans] Загрузка
+*[idx] 30 [trans] Подожди...
+*[idx] 31 [trans] Полный экран:
+*[idx] 32 [trans] Разрешение:
+*[idx] 33 [trans] Музыка
+*[idx] 34 [trans] Эффекты
+*[idx] 35 [trans] Язык
+*[idx] 36 [trans] Детализация:
+*[idx] 37 [trans] Автор:
+*[idx] 38 [trans] Турнир:
+*[idx] 39 [trans] Кубок:
+*[idx] 40 [trans] Гонка окончена
+*[idx] 43 [trans] Справка

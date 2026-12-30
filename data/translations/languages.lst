@@ -1,0 +1,16 @@
+# The first entry is the default language.
+
+*[lang] en_GB [language] English
+*[lang] it_IT [language] Italiano
+*[lang] es_ES [language] Español
+*[lang] pt_BR [language] Português
+*[lang] fr_FR [language] Français
+*[lang] de_DE [language] Deutsch
+*[lang] pl_PL [language] Polski
+*[lang] sl_SI [language] Slovenščina
+*[lang] nl_NL [language] Nederlands
+*[lang] sv_SE [language] Svenska
+*[lang] fi_FI [language] Suomi
+*[lang] da_DK [language] Dansk
+*[lang] tr_TR [language] Türkçe
+*[lang] ru_RU [language] Русский

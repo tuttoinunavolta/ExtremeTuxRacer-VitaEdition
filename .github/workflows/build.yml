@@ -1,0 +1,49 @@
+name: Build
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  vpk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install VitaSDK and libraries
+        run: |
+          git clone --depth 1 https://github.com/vitasdk/vdpm /tmp/vdpm
+          /tmp/vdpm/bootstrap-vitasdk.sh --install-dir "$HOME/vitasdk"
+          echo "VITASDK=$HOME/vitasdk" >> "$GITHUB_ENV"
+          echo "$HOME/vitasdk/bin" >> "$GITHUB_PATH"
+          export VITASDK="$HOME/vitasdk"
+          export PATH="$VITASDK/bin:$PATH"
+          yes | vdpm install zlib libpng libjpeg-turbo libogg libvorbis flac libmodplug libxmp-lite bzip2 mpg123 opus opusfile libwebp \
+            freetype sdl2 sdl2_image sdl2_mixer libmathneon taihen SceShaccCgExt vitaShaRK vitaGL
+      - name: Build
+        run: |
+          cmake -S . -B build
+          cmake --build build -j4
+      - name: Pack the game data
+        run: |
+          mkdir -p pack/ExtremeTuxRacer
+          cp -r data pack/ExtremeTuxRacer/data
+          cp build/version.txt pack/ExtremeTuxRacer/data/version.txt
+          (cd pack && zip -q -r -X -9 ../build/ExtremeTuxRacer-data.zip ExtremeTuxRacer)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ExtremeTuxRacer
+          path: |
+            build/ExtremeTuxRacer.vpk
+            build/ExtremeTuxRacer-data.zip
+      # Una nuova release esce solo quando cambia il file VERSION.
+      - name: Publish the release
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="v$(cat VERSION)"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag already exists."
+          else
+            gh release create "$tag" build/ExtremeTuxRacer.vpk build/ExtremeTuxRacer-data.zip \
+              --target "$GITHUB_SHA" --latest --title "Extreme Tux Racer $tag" \
+              --notes "Install ExtremeTuxRacer.vpk with VitaShell, then extract ExtremeTuxRacer-data.zip into ux0:data/. Requires libshacccg.suprx in ur0:data/."
+          fi

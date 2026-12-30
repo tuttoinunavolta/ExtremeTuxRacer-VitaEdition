@@ -1,0 +1,98 @@
+# Pablo, rosy-faced lovebird (blue series) - character for Extreme Tux Racer (spheres format)
+
+# Materials
+*[material] 1 [mat] teal [diff] 0.23 0.55 0.49 [spec] 0.08 0.08 0.08 [exp] 15.0
+*[material] 1 [mat] green [diff] 0.24 0.53 0.41 [spec] 0.08 0.08 0.08 [exp] 15.0
+*[material] 1 [mat] wing [diff] 0.17 0.44 0.38 [spec] 0.08 0.08 0.08 [exp] 15.0
+*[material] 1 [mat] aqua [diff] 0.48 0.75 0.67 [spec] 0.08 0.08 0.08 [exp] 15.0
+*[material] 1 [mat] pale [diff] 0.72 0.82 0.80 [spec] 0.08 0.08 0.08 [exp] 15.0
+*[material] 1 [mat] white [diff] 0.93 0.93 0.91 [spec] 0.08 0.08 0.08 [exp] 15.0
+*[material] 1 [mat] cream [diff] 0.96 0.91 0.75 [spec] 0.08 0.08 0.08 [exp] 15.0
+*[material] 1 [mat] blue [diff] 0.12 0.28 0.82 [spec] 0.08 0.08 0.08 [exp] 15.0
+*[material] 1 [mat] slate [diff] 0.20 0.24 0.27 [spec] 0.08 0.08 0.08 [exp] 15.0
+*[material] 1 [mat] beak [diff] 0.89 0.78 0.72 [spec] 0.3 0.3 0.3 [exp] 25.0
+*[material] 1 [mat] beakdk [diff] 0.73 0.63 0.59 [spec] 0.2 0.2 0.2 [exp] 20.0
+*[material] 1 [mat] foot [diff] 0.74 0.67 0.67 [spec] 0.1 0.1 0.1 [exp] 10.0
+*[material] 1 [mat] eye [diff] 0.06 0.05 0.06 [spec] 0.7 0.7 0.7 [exp] 70.0
+*[material] 1 [mat] glint [diff] 0.98 0.98 0.98 [spec] 0.2 0.2 0.2 [exp] 10.0
+
+# Skeleton (same joints as Tux)
+*[node] 1 [par] 0 [order] 04 [trans] 0.000 -0.021 0.084 [scale] 0.280 0.280 0.280 [name] complete figure
+*[node] 3 [par] 1 [order] 0 [trans] 0.00 0.40 0.05 [name] breast
+*[node] 5 [par] 1 [order] 02 [trans] 0.00 0.90 0.07 [rot] 0.00 90.00 0.00 [name] neck and head
+*[node] 6 [par] 5 [joint] neck [name] joint for neck
+*[node] 7 [par] 6 [order] 2 [rot] 0.00 -90.00 0.00 [name] neck and head
+*[node] 11 [par] 7 [order] 02 [trans] 0.00 0.30 0.07 [rot] 0.00 90.00 0.00 [name] head
+*[node] 12 [par] 11 [joint] head [name] joint for head
+*[node] 14 [par] 12 [order] 02 [trans] 0.00 0.20 0.00 [rot] 0.00 -90.00 0.00 [name] head
+*[node] 22 [par] 3 [order] 2031 [trans] -0.56 0.30 0.00 [rot] 90.00 180.00 45.00 [name] left arm
+*[node] 23 [par] 22 [joint] left_shldr [name] joint for left shoulder
+*[node] 24 [par] 23 [order] 01 [trans] -0.22 0.00 0.00 [rot] -90.00 0.00 0.00 [name] left arm
+*[node] 26 [par] 3 [order] 031 [trans] -0.56 0.30 0.00 [rot] -90.00 0.00 45.00 [name] right arm
+*[node] 27 [par] 26 [joint] right_shldr [name] joint for right shoulder
+*[node] 28 [par] 27 [order] 01 [trans] -0.22 0.00 0.00 [rot] 90.00 0.00 0.00 [name] right arm
+*[node] 46 [par] 1 [order] 209 [trans] -0.28 -0.80 0.00 [rot] 0.00 180.00 110.00 [name] left leg
+*[node] 47 [par] 46 [joint] left_hip [name] joint for left leg
+*[node] 48 [par] 47 [order] 02 [trans] 0.00 -0.10 0.00 [rot] 0.00 -110.00 0.00 [name] left leg
+*[node] 56 [par] 48 [order] 02 [trans] 0.00 -0.21 0.00 [rot] 0.00 90.00 0.00 [name] left lower leg and foot
+*[node] 57 [par] 56 [joint] left_knee [name] joint for left knee
+*[node] 58 [par] 57 [order] 02 [trans] 0.00 -0.13 0.00 [rot] 0.00 -90.00 0.00 [name] left lower leg and foot
+*[node] 64 [par] 58 [order] 02 [trans] 0.00 -0.18 0.00 [rot] 0.00 -50.00 0.00 [name] left foot
+*[node] 65 [par] 64 [joint] left_ankle [name] joint for left ankle
+*[node] 76 [par] 65 [order] 0 [trans] -0.13 0.00 0.00 [name] left foot
+*[node] 51 [par] 1 [order] 02 [trans] -0.28 -0.80 0.00 [rot] 0.00 -110.00 0.00 [name] right leg
+*[node] 52 [par] 51 [joint] right_hip [name] joint for right leg
+*[node] 53 [par] 52 [order] 02 [trans] 0.00 -0.10 0.00 [rot] 0.00 110.00 0.00 [name] right leg
+*[node] 60 [par] 53 [order] 02 [trans] 0.00 -0.21 0.00 [rot] 0.00 -90.00 0.00 [name] right lower leg and foot
+*[node] 61 [par] 60 [joint] right_knee [name] joint for right knee
+*[node] 62 [par] 61 [order] 02 [trans] 0.00 -0.13 0.00 [rot] 0.00 90.00 0.00 [name] right lower leg and foot
+*[node] 66 [par] 62 [order] 02 [trans] 0.00 -0.18 0.00 [rot] 0.00 50.00 0.00 [name] right foot
+*[node] 67 [par] 66 [joint] right_ankle [name] joint for right ankle
+*[node] 81 [par] 67 [order] 0 [trans] -0.13 0.00 0.00 [name] right foot
+*[node] 68 [par] 1 [order] 01 [trans] 0.00 -0.40 -0.50 [rot] -60.00 0.00 0.00 [name] tail
+*[node] 69 [par] 68 [joint] tail [name] joint for tail
+*[node] 70 [par] 69 [order] 0 [trans] 0.00 0.15 0.00 [name] tail
+
+# Body parts
+*[node] 86 [par] 1 [order] 012345 [trans] 0.000 -0.050 0.000 [rot] -0.00 0.00 -0.00 [scale] 0.680 0.940 0.600 [vis] 8 [mat] teal [name] body [shad] 1
+*[node] 87 [par] 1 [order] 012345 [trans] 0.000 0.020 0.190 [rot] -0.00 0.00 -0.00 [scale] 0.590 0.850 0.490 [vis] 8 [mat] aqua [name] belly
+*[node] 88 [par] 1 [order] 012345 [trans] 0.000 0.480 0.060 [rot] -0.00 0.00 -0.00 [scale] 0.580 0.580 0.510 [vis] 8 [mat] teal [name] chest [shad] 1
+*[node] 89 [par] 1 [order] 012345 [trans] 0.000 0.520 0.170 [rot] -0.00 0.00 -0.00 [scale] 0.520 0.520 0.470 [vis] 8 [mat] pale [name] bib
+*[node] 90 [par] 1 [order] 012345 [trans] 0.000 -0.640 -0.170 [rot] -0.00 0.00 -0.00 [scale] 0.490 0.520 0.470 [vis] 8 [mat] blue [name] rump [shad] 1
+*[node] 91 [par] 1 [order] 012345 [trans] 0.000 0.120 -0.220 [rot] -0.00 0.00 -0.00 [scale] 0.550 0.620 0.420 [vis] 8 [mat] green [name] back
+*[node] 92 [par] 7 [order] 012345 [trans] 0.000 0.050 0.000 [rot] -0.00 0.00 -0.00 [scale] 0.480 0.440 0.440 [vis] 7 [mat] teal [name] neck [shad] 1
+*[node] 93 [par] 7 [order] 012345 [trans] 0.000 0.070 0.100 [rot] -0.00 0.00 -0.00 [scale] 0.400 0.380 0.370 [vis] 7 [mat] pale [name] throat
+*[node] 94 [par] 14 [order] 012345 [trans] 0.000 -0.000 -0.060 [rot] -0.00 0.00 -0.00 [scale] 0.550 0.530 0.510 [vis] 8 [mat] teal [name] head [shad] 1
+*[node] 95 [par] 14 [order] 012345 [trans] 0.000 -0.130 0.090 [rot] -0.00 0.00 -0.00 [scale] 0.520 0.450 0.450 [vis] 8 [mat] white [name] face
+*[node] 96 [par] 14 [order] 012345 [trans] 0.000 0.100 0.190 [rot] -0.00 0.00 -0.00 [scale] 0.340 0.160 0.280 [vis] 5 [mat] cream [name] forehead
+*[node] 97 [par] 14 [order] 012345 [trans] -0.335 0.010 0.395 [rot] -0.00 0.00 -0.00 [scale] 0.085 0.095 0.070 [vis] 3 [mat] eye [name] eye
+*[node] 98 [par] 14 [order] 012345 [trans] -0.330 0.050 0.463 [rot] -0.00 0.00 -0.00 [scale] 0.027 0.029 0.017 [vis] 3 [mat] glint [name] glint
+*[node] 99 [par] 14 [order] 012345 [trans] 0.335 0.010 0.395 [rot] -0.00 0.00 -0.00 [scale] 0.085 0.095 0.070 [vis] 3 [mat] eye [name] eye
+*[node] 100 [par] 14 [order] 012345 [trans] 0.330 0.050 0.463 [rot] -0.00 0.00 -0.00 [scale] 0.027 0.029 0.017 [vis] 3 [mat] glint [name] glint
+*[node] 101 [par] 14 [order] 012345 [trans] 0.000 -0.100 0.540 [rot] 20.00 0.00 -0.00 [scale] 0.165 0.190 0.200 [vis] 5 [mat] beak [name] beak
+*[node] 102 [par] 14 [order] 012345 [trans] 0.000 -0.240 0.635 [rot] -15.00 0.00 -0.00 [scale] 0.090 0.140 0.095 [vis] 3 [mat] beak [name] beak tip
+*[node] 103 [par] 14 [order] 012345 [trans] 0.000 -0.310 0.510 [rot] -0.00 0.00 -0.00 [scale] 0.110 0.090 0.120 [vis] 3 [mat] beakdk [name] lower beak
+*[node] 104 [par] 24 [order] 012345 [trans] 0.821 -1.195 0.150 [rot] 175.17 -1.50 17.24 [scale] 0.240 0.534 0.110 [vis] 8 [mat] green [name] wing [shad] 1
+*[node] 105 [par] 24 [order] 012345 [trans] 0.856 -1.103 0.235 [rot] 172.73 -2.01 15.40 [scale] 0.200 0.347 0.090 [vis] 5 [mat] wing [name] wing coverts
+*[node] 106 [par] 24 [order] 012345 [trans] 0.574 -1.810 0.185 [rot] -179.30 0.32 24.62 [scale] 0.140 0.453 0.070 [vis] 7 [mat] slate [name] flight feathers [shad] 1
+*[node] 107 [par] 28 [order] 012345 [trans] 0.821 -1.195 -0.150 [rot] 4.83 -1.50 162.76 [scale] 0.240 0.534 0.110 [vis] 8 [mat] green [name] wing [shad] 1
+*[node] 108 [par] 28 [order] 012345 [trans] 0.856 -1.103 -0.235 [rot] 7.27 -2.01 164.60 [scale] 0.200 0.347 0.090 [vis] 5 [mat] wing [name] wing coverts
+*[node] 109 [par] 28 [order] 012345 [trans] 0.574 -1.810 -0.185 [rot] -0.70 0.32 155.38 [scale] 0.140 0.453 0.070 [vis] 7 [mat] slate [name] flight feathers [shad] 1
+*[node] 110 [par] 48 [order] 012345 [trans] 0.580 0.180 -0.180 [rot] -180.00 -0.00 -180.00 [scale] 0.200 0.250 0.220 [vis] 5 [mat] aqua [name] thigh
+*[node] 111 [par] 58 [order] 012345 [trans] 0.595 0.260 -0.230 [rot] -167.92 -0.43 -2.00 [scale] 0.070 0.183 0.070 [vis] 3 [mat] foot [name] leg
+*[node] 112 [par] 76 [order] 012345 [trans] 0.264 0.225 -0.759 [rot] -27.40 -65.19 70.59 [scale] 0.050 0.172 0.045 [vis] 3 [mat] foot [name] front toe
+*[node] 113 [par] 76 [order] 012345 [trans] 0.442 0.225 -0.590 [rot] 165.41 12.30 -79.59 [scale] 0.050 0.143 0.045 [vis] 3 [mat] foot [name] back toe
+*[node] 114 [par] 76 [order] 012345 [trans] 0.177 0.225 -0.655 [rot] -168.61 12.08 81.80 [scale] 0.050 0.172 0.045 [vis] 3 [mat] foot [name] front toe
+*[node] 115 [par] 76 [order] 012345 [trans] 0.375 0.225 -0.509 [rot] 33.34 -63.41 -66.77 [scale] 0.050 0.143 0.045 [vis] 3 [mat] foot [name] back toe
+*[node] 116 [par] 53 [order] 012345 [trans] 0.580 0.180 0.180 [rot] -0.00 0.00 -0.00 [scale] 0.200 0.250 0.220 [vis] 5 [mat] aqua [name] thigh
+*[node] 117 [par] 62 [order] 012345 [trans] 0.595 0.260 0.230 [rot] -12.08 -0.43 -178.00 [scale] 0.070 0.183 0.070 [vis] 3 [mat] foot [name] leg
+*[node] 118 [par] 81 [order] 012345 [trans] 0.177 0.225 0.655 [rot] -11.39 12.08 98.20 [scale] 0.050 0.172 0.045 [vis] 3 [mat] foot [name] front toe
+*[node] 119 [par] 81 [order] 012345 [trans] 0.375 0.225 0.509 [rot] 146.66 -63.41 -113.23 [scale] 0.050 0.143 0.045 [vis] 3 [mat] foot [name] back toe
+*[node] 120 [par] 81 [order] 012345 [trans] 0.264 0.225 0.759 [rot] -152.60 -65.19 109.41 [scale] 0.050 0.172 0.045 [vis] 3 [mat] foot [name] front toe
+*[node] 121 [par] 81 [order] 012345 [trans] 0.442 0.225 0.590 [rot] 14.59 12.30 -100.41 [scale] 0.050 0.143 0.045 [vis] 3 [mat] foot [name] back toe
+*[node] 122 [par] 70 [order] 012345 [trans] 0.000 -0.782 -0.535 [rot] 68.00 0.00 -0.00 [scale] 0.200 0.550 0.080 [vis] 8 [mat] blue [name] tail [shad] 1
+*[node] 123 [par] 70 [order] 012345 [trans] -0.190 -0.777 -0.446 [rot] 65.89 -1.14 -10.94 [scale] 0.130 0.480 0.065 [vis] 7 [mat] wing [name] tail side [shad] 1
+*[node] 124 [par] 70 [order] 012345 [trans] -0.270 -0.947 -0.821 [rot] 65.89 -1.14 -10.94 [scale] 0.090 0.150 0.050 [vis] 3 [mat] slate [name] tail tip
+*[node] 125 [par] 70 [order] 012345 [trans] 0.190 -0.777 -0.446 [rot] 65.89 1.14 10.94 [scale] 0.130 0.480 0.065 [vis] 7 [mat] wing [name] tail side [shad] 1
+*[node] 126 [par] 70 [order] 012345 [trans] 0.270 -0.947 -0.821 [rot] 65.89 1.14 10.94 [scale] 0.090 0.150 0.050 [vis] 3 [mat] slate [name] tail tip
+*[node] 127 [par] 70 [order] 012345 [trans] 0.000 -0.951 -0.947 [rot] 68.00 0.00 -0.00 [scale] 0.130 0.180 0.060 [vis] 3 [mat] slate [name] tail tip

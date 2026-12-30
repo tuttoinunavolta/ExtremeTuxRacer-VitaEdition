@@ -1,0 +1,44 @@
+# Please, don't change the idx
+
+*[idx] 0 [trans] TRYCK PÅ EN KNAPP
+*[idx] 1 [trans] Spela tävling
+*[idx] 2 [trans] Fritt race
+*[idx] 3 [trans] Alternativ
+*[idx] 4 [trans] Medverkande
+*[idx] 5 [trans] Avsluta
+*[idx] 6 [trans] Välj en tävling
+*[idx] 7 [trans] Välj en cup
+*[idx] 8 [trans] Tillbaka
+*[idx] 9 [trans] Fortsätt
+*[idx] 10 [trans] Cupen är fortfarande låst
+*[idx] 11 [trans] Sillar:
+*[idx] 12 [trans] Tid:
+*[idx] 13 [trans] Kör!
+*[idx] 14 [trans] sekunder
+*[idx] 15 [trans] OK
+*[idx] 16 [trans] Snyggt! Cupen är din!
+*[idx] 17 [trans] Du är nu på nivå
+*[idx] 18 [trans] Synd, du klarade det inte
+*[idx] 19 [trans] Inga liv kvar
+*[idx] 20 [trans] Välj en bana
+*[idx] 21 [trans] Missat, -1 liv
+*[idx] 22 [trans] Klarat, inget extraliv
+*[idx] 23 [trans] Klarat, +1 liv
+*[idx] 24 [trans] Klarat, +2 liv
+*[idx] 25 [trans] Racet avbrutet
+*[idx] 26 [trans] Poäng:
+*[idx] 27 [trans] poäng
+*[idx] 28 [trans] Avbryt
+*[idx] 29 [trans] Laddar
+*[idx] 30 [trans] Vänta ...
+*[idx] 31 [trans] Helskärm:
+*[idx] 32 [trans] Upplösning:
+*[idx] 33 [trans] Musik
+*[idx] 34 [trans] Effekter
+*[idx] 35 [trans] Språk
+*[idx] 36 [trans] Detaljer:
+*[idx] 37 [trans] Skapare:
+*[idx] 38 [trans] Tävling:
+*[idx] 39 [trans] Cup:
+*[idx] 40 [trans] Racet är slut
+*[idx] 43 [trans] Hjälp

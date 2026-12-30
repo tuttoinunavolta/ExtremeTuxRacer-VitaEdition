@@ -1,0 +1,100 @@
+# Kirby, maltipoo - character for Extreme Tux Racer (spheres format)
+
+# Materials
+*[material] 1 [mat] silver [diff] 0.64 0.63 0.61 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] light [diff] 0.71 0.70 0.67 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] mid [diff] 0.56 0.54 0.52 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] headc [diff] 0.57 0.55 0.52 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] dark [diff] 0.45 0.43 0.41 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] cream [diff] 0.72 0.67 0.62 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] muzzle [diff] 0.50 0.42 0.37 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] beard [diff] 0.60 0.53 0.46 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] collar [diff] 0.70 0.60 0.49 [spec] 0.06 0.06 0.06 [exp] 10.0
+*[material] 1 [mat] nose [diff] 0.09 0.08 0.08 [spec] 0.35 0.35 0.35 [exp] 30.0
+*[material] 1 [mat] eye [diff] 0.13 0.09 0.07 [spec] 0.6 0.6 0.6 [exp] 60.0
+*[material] 1 [mat] glint [diff] 0.98 0.98 0.98 [spec] 0.2 0.2 0.2 [exp] 10.0
+*[material] 1 [mat] tongue [diff] 0.87 0.42 0.48 [spec] 0.15 0.15 0.15 [exp] 20.0
+*[material] 1 [mat] gold [diff] 0.84 0.69 0.27 [spec] 0.6 0.6 0.6 [exp] 40.0
+
+# Skeleton (same joints as Tux)
+*[node] 1 [par] 0 [order] 04 [trans] 0.000 0.019 0.036 [scale] 0.340 0.340 0.340 [name] complete figure
+*[node] 3 [par] 1 [order] 0 [trans] 0.00 0.40 0.05 [name] breast
+*[node] 5 [par] 1 [order] 02 [trans] 0.00 0.90 0.07 [rot] 0.00 90.00 0.00 [name] neck and head
+*[node] 6 [par] 5 [joint] neck [name] joint for neck
+*[node] 7 [par] 6 [order] 2 [rot] 0.00 -90.00 0.00 [name] neck and head
+*[node] 11 [par] 7 [order] 02 [trans] 0.00 0.30 0.07 [rot] 0.00 90.00 0.00 [name] head
+*[node] 12 [par] 11 [joint] head [name] joint for head
+*[node] 14 [par] 12 [order] 02 [trans] 0.00 0.20 0.00 [rot] 0.00 -90.00 0.00 [name] head
+*[node] 22 [par] 3 [order] 2031 [trans] -0.56 0.30 0.00 [rot] 90.00 180.00 45.00 [name] left arm
+*[node] 23 [par] 22 [joint] left_shldr [name] joint for left shoulder
+*[node] 24 [par] 23 [order] 01 [trans] -0.22 0.00 0.00 [rot] -90.00 0.00 0.00 [name] left arm
+*[node] 26 [par] 3 [order] 031 [trans] -0.56 0.30 0.00 [rot] -90.00 0.00 45.00 [name] right arm
+*[node] 27 [par] 26 [joint] right_shldr [name] joint for right shoulder
+*[node] 28 [par] 27 [order] 01 [trans] -0.22 0.00 0.00 [rot] 90.00 0.00 0.00 [name] right arm
+*[node] 46 [par] 1 [order] 209 [trans] -0.28 -0.80 0.00 [rot] 0.00 180.00 110.00 [name] left leg
+*[node] 47 [par] 46 [joint] left_hip [name] joint for left leg
+*[node] 48 [par] 47 [order] 02 [trans] 0.00 -0.10 0.00 [rot] 0.00 -110.00 0.00 [name] left leg
+*[node] 56 [par] 48 [order] 02 [trans] 0.00 -0.21 0.00 [rot] 0.00 90.00 0.00 [name] left lower leg and foot
+*[node] 57 [par] 56 [joint] left_knee [name] joint for left knee
+*[node] 58 [par] 57 [order] 02 [trans] 0.00 -0.13 0.00 [rot] 0.00 -90.00 0.00 [name] left lower leg and foot
+*[node] 64 [par] 58 [order] 02 [trans] 0.00 -0.18 0.00 [rot] 0.00 -50.00 0.00 [name] left foot
+*[node] 65 [par] 64 [joint] left_ankle [name] joint for left ankle
+*[node] 76 [par] 65 [order] 0 [trans] -0.13 0.00 0.00 [name] left foot
+*[node] 51 [par] 1 [order] 02 [trans] -0.28 -0.80 0.00 [rot] 0.00 -110.00 0.00 [name] right leg
+*[node] 52 [par] 51 [joint] right_hip [name] joint for right leg
+*[node] 53 [par] 52 [order] 02 [trans] 0.00 -0.10 0.00 [rot] 0.00 110.00 0.00 [name] right leg
+*[node] 60 [par] 53 [order] 02 [trans] 0.00 -0.21 0.00 [rot] 0.00 -90.00 0.00 [name] right lower leg and foot
+*[node] 61 [par] 60 [joint] right_knee [name] joint for right knee
+*[node] 62 [par] 61 [order] 02 [trans] 0.00 -0.13 0.00 [rot] 0.00 90.00 0.00 [name] right lower leg and foot
+*[node] 66 [par] 62 [order] 02 [trans] 0.00 -0.18 0.00 [rot] 0.00 50.00 0.00 [name] right foot
+*[node] 67 [par] 66 [joint] right_ankle [name] joint for right ankle
+*[node] 81 [par] 67 [order] 0 [trans] -0.13 0.00 0.00 [name] right foot
+*[node] 68 [par] 1 [order] 01 [trans] 0.00 -0.40 -0.50 [rot] -60.00 0.00 0.00 [name] tail
+*[node] 69 [par] 68 [joint] tail [name] joint for tail
+*[node] 70 [par] 69 [order] 0 [trans] 0.00 0.15 0.00 [name] tail
+
+# Body parts
+*[node] 86 [par] 1 [order] 012345 [trans] 0.000 -0.050 0.000 [rot] -0.00 0.00 -0.00 [scale] 0.700 0.900 0.620 [vis] 8 [mat] silver [name] body [shad] 1
+*[node] 87 [par] 1 [order] 012345 [trans] 0.000 0.460 0.040 [rot] -0.00 0.00 -0.00 [scale] 0.620 0.600 0.550 [vis] 8 [mat] silver [name] chest [shad] 1
+*[node] 88 [par] 1 [order] 012345 [trans] 0.000 0.150 0.200 [rot] -0.00 0.00 -0.00 [scale] 0.550 0.760 0.500 [vis] 8 [mat] cream [name] belly
+*[node] 89 [par] 1 [order] 012345 [trans] 0.000 -0.550 -0.040 [rot] -0.00 0.00 -0.00 [scale] 0.680 0.540 0.600 [vis] 8 [mat] light [name] rump [shad] 1
+*[node] 90 [par] 7 [order] 012345 [trans] 0.000 -0.000 -0.010 [rot] -0.00 0.00 -0.00 [scale] 0.430 0.420 0.390 [vis] 7 [mat] mid [name] neck [shad] 1
+*[node] 91 [par] 7 [order] 012345 [trans] 0.000 0.030 0.000 [rot] -0.00 0.00 -0.00 [scale] 0.470 0.075 0.430 [vis] 7 [mat] collar [name] collar
+*[node] 92 [par] 7 [order] 012345 [trans] 0.000 -0.040 0.430 [rot] -0.00 0.00 -0.00 [scale] 0.070 0.080 0.040 [vis] 3 [mat] gold [name] tag
+*[node] 93 [par] 14 [order] 012345 [trans] -0.000 0.020 -0.020 [rot] -0.00 0.00 -0.00 [scale] 0.550 0.530 0.510 [vis] 8 [mat] headc [name] head [shad] 1
+*[node] 94 [par] 14 [order] 012345 [trans] -0.000 0.480 -0.040 [rot] -0.00 0.00 -0.00 [scale] 0.220 0.187 0.220 [vis] 5 [mat] silver [name] tuft
+*[node] 95 [par] 14 [order] 012345 [trans] -0.220 0.420 -0.120 [rot] -0.00 0.00 -0.00 [scale] 0.200 0.170 0.200 [vis] 5 [mat] mid [name] tuft
+*[node] 96 [par] 14 [order] 012345 [trans] 0.230 0.410 -0.100 [rot] -0.00 0.00 -0.00 [scale] 0.190 0.162 0.190 [vis] 4 [mat] headc [name] tuft
+*[node] 97 [par] 14 [order] 012345 [trans] -0.000 0.320 -0.360 [rot] -0.00 0.00 -0.00 [scale] 0.240 0.204 0.240 [vis] 5 [mat] mid [name] tuft
+*[node] 98 [par] 14 [order] 012345 [trans] 0.020 0.500 -0.200 [rot] -0.00 0.00 -0.00 [scale] 0.150 0.128 0.150 [vis] 4 [mat] light [name] tuft
+*[node] 99 [par] 14 [order] 012345 [trans] -0.000 -0.140 0.380 [rot] -0.00 0.00 -0.00 [scale] 0.270 0.220 0.240 [vis] 5 [mat] muzzle [name] muzzle
+*[node] 100 [par] 14 [order] 012345 [trans] -0.160 -0.200 0.430 [rot] -0.00 0.00 20.00 [scale] 0.200 0.120 0.150 [vis] 5 [mat] beard [name] moustache
+*[node] 101 [par] 14 [order] 012345 [trans] -0.215 0.120 0.435 [rot] -0.00 0.00 -0.00 [scale] 0.085 0.095 0.065 [vis] 3 [mat] eye [name] eye
+*[node] 102 [par] 14 [order] 012345 [trans] -0.190 0.155 0.495 [rot] -0.00 0.00 -0.00 [scale] 0.026 0.028 0.018 [vis] 3 [mat] glint [name] glint
+*[node] 103 [par] 14 [order] 012345 [trans] -0.230 0.280 0.340 [rot] -0.00 0.00 3.00 [scale] 0.150 0.055 0.090 [vis] 4 [mat] light [name] eyebrow
+*[node] 104 [par] 14 [order] 012345 [trans] -0.570 -0.015 -0.050 [rot] -7.08 2.58 160.05 [scale] 0.170 0.461 0.250 [vis] 7 [mat] dark [name] ear [shad] 1
+*[node] 105 [par] 14 [order] 012345 [trans] 0.160 -0.200 0.430 [rot] -0.00 0.00 -20.00 [scale] 0.200 0.120 0.150 [vis] 5 [mat] beard [name] moustache
+*[node] 106 [par] 14 [order] 012345 [trans] 0.215 0.120 0.435 [rot] -0.00 0.00 -0.00 [scale] 0.085 0.095 0.065 [vis] 3 [mat] eye [name] eye
+*[node] 107 [par] 14 [order] 012345 [trans] 0.190 0.155 0.495 [rot] -0.00 0.00 -0.00 [scale] 0.026 0.028 0.018 [vis] 3 [mat] glint [name] glint
+*[node] 108 [par] 14 [order] 012345 [trans] 0.230 0.280 0.340 [rot] -0.00 0.00 -3.00 [scale] 0.150 0.055 0.090 [vis] 4 [mat] light [name] eyebrow
+*[node] 109 [par] 14 [order] 012345 [trans] 0.570 -0.015 -0.050 [rot] -7.08 -2.58 -160.05 [scale] 0.170 0.461 0.250 [vis] 7 [mat] dark [name] ear [shad] 1
+*[node] 110 [par] 14 [order] 012345 [trans] -0.000 -0.040 0.615 [rot] -0.00 0.00 -0.00 [scale] 0.110 0.085 0.080 [vis] 4 [mat] nose [name] nose
+*[node] 111 [par] 14 [order] 012345 [trans] -0.000 -0.320 0.520 [rot] 15.00 0.00 -0.00 [scale] 0.085 0.110 0.045 [vis] 4 [mat] tongue [name] tongue
+*[node] 112 [par] 24 [order] 012345 [trans] 1.054 -0.735 -0.190 [rot] 168.96 -25.58 -114.31 [scale] 0.190 0.358 0.190 [vis] 5 [mat] silver [name] front leg [shad] 1
+*[node] 113 [par] 24 [order] 012345 [trans] 1.373 -0.573 -0.370 [rot] -180.00 -0.00 -135.00 [scale] 0.200 0.210 0.160 [vis] 5 [mat] light [name] front paw [shad] 1
+*[node] 114 [par] 24 [order] 012345 [trans] 1.549 -0.523 -0.380 [rot] -180.00 -0.00 -135.00 [scale] 0.070 0.080 0.070 [vis] 3 [mat] light [name] toe
+*[node] 115 [par] 24 [order] 012345 [trans] 1.422 -0.396 -0.380 [rot] -180.00 -0.00 -135.00 [scale] 0.070 0.080 0.070 [vis] 3 [mat] light [name] toe
+*[node] 116 [par] 28 [order] 012345 [trans] 1.054 -0.735 0.190 [rot] 11.04 -25.58 -65.69 [scale] 0.190 0.358 0.190 [vis] 5 [mat] silver [name] front leg [shad] 1
+*[node] 117 [par] 28 [order] 012345 [trans] 1.373 -0.573 0.370 [rot] -0.00 0.00 -45.00 [scale] 0.200 0.210 0.160 [vis] 5 [mat] light [name] front paw [shad] 1
+*[node] 118 [par] 28 [order] 012345 [trans] 1.422 -0.396 0.380 [rot] -0.00 0.00 -45.00 [scale] 0.070 0.080 0.070 [vis] 3 [mat] light [name] toe
+*[node] 119 [par] 28 [order] 012345 [trans] 1.549 -0.523 0.380 [rot] -0.00 0.00 -45.00 [scale] 0.070 0.080 0.070 [vis] 3 [mat] light [name] toe
+*[node] 120 [par] 48 [order] 012345 [trans] 0.720 0.180 -0.120 [rot] -180.00 -0.00 -180.00 [scale] 0.300 0.380 0.360 [vis] 7 [mat] silver [name] haunch [shad] 1
+*[node] 121 [par] 58 [order] 012345 [trans] 0.750 0.210 -0.170 [rot] -176.20 -0.25 -3.81 [scale] 0.170 0.251 0.170 [vis] 5 [mat] mid [name] hind leg
+*[node] 122 [par] 76 [order] 012345 [trans] 0.418 0.140 -0.763 [rot] -180.00 -50.00 -180.00 [scale] 0.200 0.160 0.260 [vis] 5 [mat] light [name] hind paw [shad] 1
+*[node] 123 [par] 53 [order] 012345 [trans] 0.720 0.180 0.120 [rot] -0.00 0.00 -0.00 [scale] 0.300 0.380 0.360 [vis] 7 [mat] silver [name] haunch [shad] 1
+*[node] 124 [par] 62 [order] 012345 [trans] 0.750 0.210 0.170 [rot] -3.80 -0.25 -176.19 [scale] 0.170 0.251 0.170 [vis] 5 [mat] mid [name] hind leg
+*[node] 125 [par] 81 [order] 012345 [trans] 0.418 0.140 0.763 [rot] -0.00 -50.00 -0.00 [scale] 0.200 0.160 0.260 [vis] 5 [mat] light [name] hind paw [shad] 1
+*[node] 126 [par] 70 [order] 012345 [trans] 0.010 -0.632 -0.495 [rot] 84.92 1.61 -176.54 [scale] 0.100 0.236 0.100 [vis] 5 [mat] silver [name] tail [shad] 1
+*[node] 127 [par] 70 [order] 012345 [trans] 0.045 -0.613 -0.801 [rot] 102.03 9.06 -170.09 [scale] 0.095 0.217 0.095 [vis] 5 [mat] mid [name] tail [shad] 1
+*[node] 128 [par] 70 [order] 012345 [trans] 0.100 -0.497 -1.041 [rot] 121.56 30.38 -164.68 [scale] 0.110 0.202 0.110 [vis] 5 [mat] light [name] tail [shad] 1
+*[node] 129 [par] 70 [order] 012345 [trans] 0.150 -0.323 -1.159 [rot] -4.29 30.99 -13.92 [scale] 0.065 0.167 0.065 [vis] 4 [mat] light [name] tail [shad] 1

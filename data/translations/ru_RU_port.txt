@@ -1,0 +1,206 @@
+# inglese<TAB>italiano<TAB>traduzione (italiano vuoto = nomi e descrizioni delle gare)
+Loading resources,	Caricamento in corso,	Загрузка,
+please wait ...	attendi...	подожди...
+Select your player name	Scegli il giocatore	Выбери игрока
+Select a character	Scegli il personaggio	Выбери персонажа
+Light	Luce	Свет
+Snow	Neve	Снег
+Wind	Vento	Ветер
+Mirror	Specchio	Зеркало
+Random	Casuale	Наугад
+Time of day and sky:	Orario e cielo:	Время суток и небо:
+sunny, cloudy,	sole, nuvole,	ясно, облачно,
+evening or night.	sera o notte.	вечер или ночь.
+Snowfall during the race.	Nevicata durante la gara.	Снегопад во время гонки.
+Heavy snow makes it	Se è fitta si vede	В сильный снег
+harder to see.	peggio la pista.	трассу видно хуже.
+Wind pushes you	Il vento ti spinge	Ветер сносит тебя
+while you race:	mentre corri: più è	во время гонки:
+the stronger, the more.	forte, più ti sposta.	чем сильнее, тем больше.
+Mirrored course:	Pista a specchio:	Зеркальная трасса:
+left turns become	le curve a sinistra	левые повороты
+right turns.	diventano curve a destra.	становятся правыми.
+Light, snow, wind and	Luce, neve, vento e	Свет, снег, ветер
+mirror are picked at	pista a specchio:	и зеркальность —
+random at the start.	a caso al via.	наугад на старте.
+Author: 	Autore: 	Автор: 
+Author:  	Autore:  	Автор:  
+Event	Evento	Турнир
+Cup	Coppa	Кубок
+ races, one after another:	 gare, una dopo l'altra:	 гонки, одна за другой:
+Highscore list	Classifica	Рекорды
+No entries for this race	Nessun record per questa pista	Рекордов пока нет
+  herrings	  aringhe	  × сельдь
+Back: X, circle or touch	Indietro: X, cerchio o touch	Назад: X, O, касание
+Back: circle or touch	Indietro: cerchio o touch	Назад: O или касание
+Extra characters	Personaggi extra	Доп. персонажи
+On	Sì	Да
+Off	No	Нет
+Save	Salva	Сохранить
+Up/down: select    Left/right: change    X: save    O: cancel	Su/giù: scegli    Sinistra/destra: cambia    X: salva    O: annulla	Крестовина: настройка    X: сохранить    O: отмена
+Up/down: select    Left/right: change	Su/giù: scegli    Sinistra/destra: cambia	Крестовина: выбор и настройка
+Paused	Pausa	Пауза
+Resume	Riprendi	Продолжить
+How to play	Come si gioca	Как играть
+Abandon race	Abbandona gara	Выйти из гонки
+Level	Livello	Уровень
+Herring	Aringhe	Сельдь
+Time (s)	Tempo (s)	Время (с)
+Score:  	Punteggio:  	Очки:  
+Herring:  	Aringhe:  	Сельдь:  
+Time:  	Tempo:  	Время:  
+Path length:  	Distanza:  	Путь:  
+Average speed:  	Velocità media:  	Ср. скорость:  
+Position 	Posizione 	Место 
+ in highscore list	 in classifica	 в рекордах
+Sunny	Sole	Ясно
+Cloudy	Nuvole	Облачно
+Evening	Sera	Вечер
+Night	Notte	Ночь
+None	Nessuna	Нет
+Light	Leggera	Слабый
+Medium	Media	Средний
+Heavy	Fitta	Сильный
+None	Nessuno	Нет
+Light	Debole	Слабый
+Medium	Medio	Средний
+Strong	Forte	Сильный
+Steer	Sterza	Рули
+left stick, D-pad or tilt the console	levetta, frecce o giroscopio	левый стик, крестовина, наклон
+Push	Spingi	Гони
+stick or D-pad up	levetta o freccia in su	стик/крестовина вверх
+Brake	Frena	Тормози
+stick or D-pad down	levetta o freccia in giù	стик/крестовина вниз
+Jump	Salta	Прыгай
+hold X, then release	tieni premuto X e rilascia	зажми X и отпусти
+Tricks in the air	Acrobazie in volo	Трюки в воздухе
+Square + stick, D-pad or tilt	Quadrato + levetta, frecce, giroscopio	Квадрат + стик, крестовина, наклон
+Pause	Pausa	Пауза
+START	START	START
+SELECT	SELECT	SELECT
+Show FPS	Mostra FPS	Счётчик FPS
+Triangle	Triangolo	Треугольник
+In menus	Nei menu	В меню
+stick or D-pad, X ok, O back, touch	levetta o frecce, X ok, O indietro, touch	стик, X: OK, O: назад, сенсор
+unknown		неизвестен
+Canadian Cup		Кубок Канады
+Swiss Cup		Кубок Швейцарии
+Tux Racer Classics		Классика Tux Racer
+Bunny Hill		Заячий холм
+Twisty Slope		Извилистый склон
+Bumpy Ride		Ухабистый спуск
+Explore The Mountains		Исследуй горы
+Frozen Lakes		Замёрзшие озёра
+Challenge One		Первое испытание
+The Downhill Fear		Жуткий спуск
+In Search Of Vodka		В поисках водки
+Hippo Run		Трасса бегемота
+Who Says Penguins Can't Fly?		А пингвины летают!
+Quiet River		Тихая река
+Frozen River		Замёрзшая река
+Secret Valleys		Тайные долины
+The Chinese Wall		Китайская стена
+Wild Mountains		Дикие горы
+Keep Your Country Tidy		Соблюдай чистоту!
+In The Search Of the Holy Grail		В поисках Святого Грааля
+Milos Castle		Замок Милоша
+Path of Daggers		Тропа кинжалов
+This Means Something		Это неспроста
+Tux At Home		Tux дома
+Chragi's Gagiwaetter		Гагиветтер Храги
+Bronze Set		Бронза
+Come Peces		Рыбоед
+Desperation		Отчаяние
+El Reto		Вызов
+Follow the White Rabbit		Следуй за белым кроликом
+60 herrings half pipe		Хафпайп: 60 сельдей
+I Like Spike		Люблю шипы
+Inception		Начало
+Maze		Лабиринт
+Penguin's Day		День пингвина
+Pygoscelis adeliae		Pygoscelis adeliae
+Rock'n'Roll		Рок-н-ролл
+Slide or Fly		Скользи или лети
+Snow Run 1		Снежный спуск 1
+Snow Run 2		Снежный спуск 2
+The Long Ride		Долгий спуск
+Touch the Moon		Коснись луны
+Touristic Ride		Прогулка
+TuXway		TuXway
+Twists		Виражи
+Tux's Wild Ride		Дикий спуск Tux
+Wild West Chute Out		Жёлоб Дикого Запада
+Let's start out easy, just collect the herring in the time limit and you'll be fine. The best part is that you don't have to use those stupid T-bar lifts.		Начнём с простого: уложись во время и собери сельдь. И никаких дурацких подъёмников!
+Tight twists make grabbing herring difficult.  Hard turns and not too much braking will lead you to victory.		На крутых виражах сельдь ловить трудно. Поворачивай резче, тормози меньше — и победишь!
+This hill has a series of ramps to tackle.  Be sure to line yourself up before getting airborne.		На этом склоне череда трамплинов. Выровняйся, прежде чем взлететь.
+If you don't reach time and herring try to find another way through the mountains.		Не хватает времени или сельди? Поищи другой путь через горы.
+A cold, silent world of rocks and ice. Regard your speed when you cross the lakes.		Холодный безмолвный мир скал и льда. Следи за скоростью на озёрах.
+A dangerous path along the mountains. Try to catch more than 60 herrings. It is possible!		Опасная тропа в горах. Попробуй собрать больше 60 сельдей. Это реально!
+Downward the hill, sliding and jumping ...		Вниз по склону: скольжение и прыжки...
+A course with a bit of everything; bumpy ice, fast trenches, jumps, tree dodging and more. Hope you enjoy.		Всего понемногу: неровный лёд, скоростные желоба, прыжки, деревья и не только. Приятной игры.
+The author says: This is a fast course that makes you think. There are three major sections to the course. The first is a twisty ride over hills and ice. The second is up on top, and the third is the fastest part of all.		От автора: быстрая трасса, где надо думать. Три части: сначала виражи по холмам и льду, потом участок поверху, а третья — самая быстрая.
+A fast and stupid course but lot of people like it.		Быстрая и бесшабашная трасса, которую многие любят.
+This one is willingly a very fast and technical ride. Keeping the pace and getting all the herrings will be quite tricky (yes, it _is_ possible) and it's easier to "fall" of the frozen river than to come back on it.		Очень быстрый и техничный спуск. Держать темп и собрать всю сельдь непросто (но можно). Вылететь с реки легко, а вернуться — нет.
+Keep your speed down to collect herring. If you rush you will hit the finish before you know it.		Сбавь скорость, чтобы собрать сельдь. Разгонишься, и финиш подкрадётся незаметно.
+Hidden places, some of them not easy to discover. There are 10 groups of dead trees - try to find them.		Тайные места, порой скрытые очень хорошо. Тут 10 групп сухих деревьев: отыщи все!
+Try to keep the top of the wall. In the case of falling down you need to find a ramp to jump back on the wall.		Старайся держаться на стене. Если упадёшь, найди трамплин и запрыгни обратно.
+Cleft mountains of ice and snow - bizarre and dangerous. If you like climbing you are encouraged to quit the paths. But be careful!		Горы льда и снега в глубоких трещинах, странные и опасные. Любишь лазать? Сходи с тропы, но осторожно!
+A long way to the end of the world.		Долгий путь на край света.
+Your task is to find the grail, and near the grail there are many herrings. Warning, it's extremely difficult to find the right path and the jumping ramps.		Найди Грааль, рядом с ним много сельди. Учти: отыскать верный путь и трамплины очень трудно.
+The course starts out with raised icy paths that are difficult to stay on. Keep your speed down to get those herring, but speed up to make those jumps. If you're lined up just right, get ready for a jump.		Сначала ледяные дорожки на высоте, удержаться на них трудно. Притормози ради сельди, разгонись перед прыжком. Заход точный? Готовься прыгать.
+Big spikes may prove to be the least of your worries on this course. Multiple paths allow you to take low or high roads, each with their own challenges.		Огромные шипы — ещё не самое страшное. Есть верхние и нижние пути, и у каждого свои трудности.
+One of the most popular courses from Bellyrub webpage		Одна из самых популярных трасс с сайта Bellyrub.
+Ok, you can take the corridor on the right, the fastest and shortest way. But if you want to catch some herrings, you must enter the labyrinth of rooms on the left.		Коридор справа — самый быстрый и короткий путь. Но за сельдью придётся идти в лабиринт комнат слева.
+The author says: a wicked course, wicked, wicked and very wicked indeed! Beginners stay home!		От автора: лютая, лютая, просто лютейшая трасса! Новичок, лучше сиди дома!
+Achievements	Obiettivi	Достижения
+Achievement unlocked: 	Obiettivo sbloccato: 	Открыто достижение: 
+First descent	Prima discesa	Первый спуск
+Feast	Scorpacciata	Пир
+Great fisher	Gran pescatore	Знатный рыбак
+Canadian champion	Campione del Canada	Чемпион Канады
+Swiss champion	Campione di Svizzera	Чемпион Швейцарии
+Acrobat	Acrobata	Акробат
+Lightning	Saetta	Молния
+Into the blizzard	Nella bufera	В пургу
+Through the mirror	Attraverso lo specchio	Зазеркалье
+Explorer	Esploratore	Исследователь
+Globetrotter	Giramondo	Путешественник
+Secret friends	Amici segreti	Тайные друзья
+Finish a race	Arriva al traguardo	Дойди до финиша
+50 herring in one race	50 aringhe in una gara	50 сельдей за гонку
+1000 herring in total	1000 aringhe in totale	1000 сельдей всего
+Win the Canadian Cup	Vinci la Coppa del Canada	Выиграй Кубок Канады
+Win the Swiss Cup	Vinci la Coppa Svizzera	Выиграй Кубок Швейцарии
+3 tricks in one race	3 acrobazie in una gara	3 трюка за гонку
+Average 75 km/h or more	Media di almeno 75 km/h	Ср. скорость от 75 км/ч
+Finish in heavy snow	Arriva al traguardo con la neve fitta	Финиш в сильный снег
+Finish a mirrored course	Finisci una pista a specchio	Финиш на зеркальной трассе
+Finish 10 different courses	Finisci 10 piste diverse	Пройди 10 разных трасс
+Finish 30 different courses	Finisci 30 piste diverse	Пройди 30 разных трасс
+Race with Pablo, Kirby and Esli	Gareggia nei panni di Pablo, Kirby ed Esli	Прокатись за Pablo, Kirby и Esli
+Circle: back to player	Cerchio: torna alla scelta di	Круг: к выбору
+and character select	giocatore e personaggio	игрока и персонажа
+Gyro controls	Giroscopio	Гироскоп
+You get	Ottieni	Награда:
++1 life	+1 vita	+1 жизнь
++2 lives	+2 vite	+2 жизни
+Your rating:	Il tuo voto:	Твоя оценка:
+Quit the race	Abbandona la gara	Выход из гонки
+Leave the cup?	Lasciare la coppa?	Прервать кубок?
+If you leave now, you lose	Se esci adesso, perdi	Если выйдешь сейчас,
+your progress in this cup.	i progressi di questa coppa.	прогресс в этом кубке пропадёт.
+Stay	Resta	Остаться
+Leave	Esci	Выйти
+X: next    O: back	X: avanti    O: indietro	X: дальше    O: назад
+Pass	Superata	Зачёт
+Locked character	Personaggio bloccato	Персонаж закрыт
+Champion Tux	Tux Campione	Tux-чемпион
+Unbeatable Tux	Tux Imbattibile	Непобедимый Tux
+Golden Tux	Tux Dorato	Золотой Tux
+Character unlocked: 	Personaggio sbloccato: 	Открыт персонаж: 
+Characters unlocked: 	Personaggi sbloccati: 	Открыты персонажи: 
+To see it, turn on Extra characters in Settings	Per vederlo, attiva i Personaggi extra in Impostazioni	Включи доп. персонажей в настройках
+To see them, turn on Extra characters in Settings	Per vederli, attiva i Personaggi extra in Impostazioni	Включи доп. персонажей в настройках
+  pts	  pts	  очк.
+  km/h	  km/h	  км/ч
+Press X to continue	Premi X per proseguire	Нажми X, чтобы продолжить

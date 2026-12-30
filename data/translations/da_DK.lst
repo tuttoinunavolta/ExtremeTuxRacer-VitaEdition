@@ -1,0 +1,44 @@
+# Please, don't change the idx
+
+*[idx] 0 [trans] TRYK PÅ EN KNAP
+*[idx] 1 [trans] Spil turnering
+*[idx] 2 [trans] Frit løb
+*[idx] 3 [trans] Indstillinger
+*[idx] 4 [trans] Medvirkende
+*[idx] 5 [trans] Afslut
+*[idx] 6 [trans] Vælg en turnering
+*[idx] 7 [trans] Vælg en pokal
+*[idx] 8 [trans] Tilbage
+*[idx] 9 [trans] Fortsæt
+*[idx] 10 [trans] Denne pokal er stadig låst
+*[idx] 11 [trans] Sild:
+*[idx] 12 [trans] Tid:
+*[idx] 13 [trans] Afsted!
+*[idx] 14 [trans] sekunder
+*[idx] 15 [trans] OK
+*[idx] 16 [trans] Flot! Pokalen er din!
+*[idx] 17 [trans] Du er nu på niveau
+*[idx] 18 [trans] Øv, du klarede den ikke
+*[idx] 19 [trans] Ikke flere liv
+*[idx] 20 [trans] Vælg en bane
+*[idx] 21 [trans] Ikke klaret, -1 liv
+*[idx] 22 [trans] Klaret, intet ekstra liv
+*[idx] 23 [trans] Klaret, +1 liv
+*[idx] 24 [trans] Klaret, +2 liv
+*[idx] 25 [trans] Løbet blev afbrudt
+*[idx] 26 [trans] Point:
+*[idx] 27 [trans] point
+*[idx] 28 [trans] Annuller
+*[idx] 29 [trans] Indlæser
+*[idx] 30 [trans] Vent ...
+*[idx] 31 [trans] Fuld skærm:
+*[idx] 32 [trans] Opløsning:
+*[idx] 33 [trans] Musik
+*[idx] 34 [trans] Effekter
+*[idx] 35 [trans] Sprog
+*[idx] 36 [trans] Detaljer:
+*[idx] 37 [trans] Af:
+*[idx] 38 [trans] Turnering:
+*[idx] 39 [trans] Pokal:
+*[idx] 40 [trans] Løbet er slut
+*[idx] 43 [trans] Hjælp

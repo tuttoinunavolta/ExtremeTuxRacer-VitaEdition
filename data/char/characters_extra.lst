@@ -1,0 +1,8 @@
+# Personaggi extra: caricati solo se l'opzione "Personaggi extra" e' accesa.
+
+*[name] Pablo [type] spheres [dir] pablo
+*[name] Kirby [type] spheres [dir] kirby
+*[name] Esli [type] spheres [dir] esli
+*[name] Champion Tux [type] spheres [dir] tux_blu
+*[name] Unbeatable Tux [type] spheres [dir] tux_platino
+*[name] Golden Tux [type] spheres [dir] tux_oro

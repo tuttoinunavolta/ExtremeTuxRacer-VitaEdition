@@ -1,0 +1,44 @@
+# Italiano
+
+*[idx] 0 [trans] PREMI UN TASTO
+*[idx] 1 [trans] Partecipa a un evento
+*[idx] 2 [trans] Gara libera
+*[idx] 3 [trans] Impostazioni
+*[idx] 4 [trans] Crediti
+*[idx] 5 [trans] Esci
+*[idx] 6 [trans] Scegli un evento
+*[idx] 7 [trans] Scegli una coppa
+*[idx] 8 [trans] Indietro
+*[idx] 9 [trans] Continua
+*[idx] 10 [trans] Non puoi ancora partecipare a questa coppa
+*[idx] 11 [trans] Aringhe:
+*[idx] 12 [trans] Tempo:
+*[idx] 13 [trans] Via!
+*[idx] 14 [trans] secondi
+*[idx] 15 [trans] OK
+*[idx] 16 [trans] Complimenti! Hai vinto la coppa!
+*[idx] 17 [trans] Hai raggiunto il livello
+*[idx] 18 [trans] Peccato, non ce l'hai fatta
+*[idx] 19 [trans] Non hai più vite
+*[idx] 20 [trans] Scegli una pista
+*[idx] 21 [trans] Fallita, -1 vita
+*[idx] 22 [trans] Superata, nessuna vita in più
+*[idx] 23 [trans] Superata, +1 vita
+*[idx] 24 [trans] Superata, +2 vite
+*[idx] 25 [trans] Gara abbandonata
+*[idx] 26 [trans] Punteggio:
+*[idx] 27 [trans] punti
+*[idx] 28 [trans] Annulla
+*[idx] 29 [trans] Caricamento
+*[idx] 30 [trans] Attendi...
+*[idx] 31 [trans] Schermo intero:
+*[idx] 32 [trans] Risoluzione:
+*[idx] 33 [trans] Musica
+*[idx] 34 [trans] Effetti
+*[idx] 35 [trans] Lingua
+*[idx] 36 [trans] Dettagli:
+*[idx] 37 [trans] Autore:
+*[idx] 38 [trans] Evento:
+*[idx] 39 [trans] Coppa:
+*[idx] 40 [trans] Gara finita
+*[idx] 43 [trans] Aiuto
