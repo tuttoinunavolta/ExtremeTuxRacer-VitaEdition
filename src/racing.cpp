@@ -29,6 +29,7 @@ GNU General Public License for more details.
 #include "textures.h"
 #include "game_ctrl.h"
 #include "achievements.h"
+#include "font.h"
 
 #define TURN_DECAY 0.5 
 #define MAX_JUMP_AMT 1.0
@@ -314,7 +315,51 @@ void CalcTrickControls (CControl *ctrl, double time_step, bool airborne) {
 //					loop
 // ====================================================================
 
+/* --- DIAGNOSI (solo ramo diagnosi-fps): tempo di ogni parte del
+   fotogramma, medie su 60 fotogrammi, sempre a schermo --- */
+#include <psp2/kernel/processmgr.h>
+enum { D_LOGIC, D_TERR, D_OBJ, D_PART, D_CHAR, D_SNOW, D_HUD, D_SWAP, D_NUM };
+static const char *const diag_name[D_NUM] =
+	{"logica", "terreno", "oggetti", "spruzzi", "personaggio", "neve", "scritte", "attesa GPU"};
+static double diag_sum[D_NUM], diag_avg[D_NUM];
+static int diag_frames = 0, diag_slow = 0, diag_slow_avg = 0;
+static uint64_t diag_last = 0, diag_start = 0;
+
+static void DiagMark (int part) {
+	uint64_t now = sceKernelGetProcessTimeWide ();
+	diag_sum[part] += (now - diag_last) / 1000.0;
+	diag_last = now;
+}
+
+static void DiagEndFrame () {
+	if (diag_last - diag_start > 18000) diag_slow++;
+	if (++diag_frames < 60) return;
+	for (int i = 0; i < D_NUM; i++) {
+		diag_avg[i] = diag_sum[i] / diag_frames;
+		diag_sum[i] = 0;
+	}
+	diag_slow_avg = diag_slow;
+	diag_frames = diag_slow = 0;
+}
+
+static void DiagDraw () {
+	char line[64];
+	double cpu = 0;
+	SetupGuiDisplay ();
+	set_gl_options (TEXFONT);
+	FT.SetSize (18);
+	FT.SetColor (colBlack);
+	for (int i = 0; i < D_NUM; i++) {
+		if (i != D_SWAP) cpu += diag_avg[i];
+		snprintf (line, sizeof (line), "%s %.1f", diag_name[i], diag_avg[i]);
+		FT.DrawString (20, 110 + i * 24, line);
+	}
+	snprintf (line, sizeof (line), "CPU %.1f  lenti %d/60", cpu, diag_slow_avg);
+	FT.DrawString (20, 110 + D_NUM * 24, line);
+}
+
 void racing_loop (double time_step){
+	diag_last = diag_start = sceKernelGetProcessTimeWide ();
     CControl *ctrl = Players.GetCtrl (g_game.player_id);
 	double ycoord = Course.FindYCoord (ctrl->cpos.x, ctrl->cpos.z);
 	bool airborne = (bool) (ctrl->cpos.y > (ycoord + JUMP_MAX_START_HEIGHT));
@@ -342,21 +387,31 @@ void racing_loop (double time_step){
 	if (sky) Env.DrawSkybox (ctrl->viewpos);
 	if (fog) Env.DrawFog ();
 	void SetupLight ();
+	DiagMark (D_LOGIC);
 	if (terr) RenderCourse ();
 	DrawTrackmarks ();
+	DiagMark (D_TERR);
 	if (trees) DrawTrees ();
+	DiagMark (D_OBJ);
 	if (param.perf_level > 2) {
 		update_particles (time_step);
 		draw_particles (ctrl);
     }
+	DiagMark (D_PART);
 	Char.Draw (g_game.char_id);
+	DiagMark (D_CHAR);
 	UpdateWind (time_step, ctrl);
 	UpdateSnow (time_step, ctrl);
 	DrawSnow (ctrl);
+	DiagMark (D_SNOW);
 	DrawHud (ctrl);
+	DiagDraw ();
+	DiagMark (D_HUD);
 	
 	Reshape (param.x_resolution, param.y_resolution);
     Winsys.SwapBuffers ();
+	DiagMark (D_SWAP);
+	DiagEndFrame ();
 	if (g_game.finish == false) g_game.time += time_step;
 } 
 
