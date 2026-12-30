@@ -1,6 +1,6 @@
 # Extreme Tux Racer: Vita Edition
 
-Extreme Tux Racer, the downhill racing game starring Tux the penguin, ported to PS Vita.
+Extreme Tux Racer, the downhill racing game starring Tux the penguin, ported to PS Vita. This port includes various QoL improvements to make the game more comfortable to play and navigate on the Vita, as well as additional content, achievements and unlockables.
 
 **This port is vibecoded**: the porting work was written with an AI (Claude, by Anthropic). It comes with no warranty.
 
@@ -40,9 +40,9 @@ Changes made for this edition:
 - Redesigned menus: player and character selection, course, event and cup race screens, pause menu, settings, help and credits.
 - Free race (formerly Practice) with course wrap-around; in cups, the next race starts on its own and leaving asks for confirmation.
 - Tricks in the air, and tilt steering that can be turned off.
-- 12 in-game achievements (not PSN trophies).
-- Optional extra characters, off by default: Pablo, Kirby and Esli.
-- Three unlockable Tux: Champion, Unbeatable and Golden.
+- 12 in-game achievements.
+- Optional extra characters, off by default: a lovebird (Pablo), a maltipoo (Kirby) and a cat (Esli).
+- Three unlockable Tux reskins: Champion, Unbeatable and Golden.
 - 14 languages: English, Italian, Spanish, Brazilian Portuguese, French, German, Polish, Slovene, Dutch, Swedish, Finnish, Danish, Turkish and Russian. Corrections are welcome.
 - LiveArea, logo and an on-console manual.
 
