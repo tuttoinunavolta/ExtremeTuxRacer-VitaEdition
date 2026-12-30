@@ -35,6 +35,8 @@ static double y_offset = 0;
 static TColor bgcol;
 static bool moving = true;
 static bool fast = false;	/* scorrimento veloce */
+#define END_WAIT 10.0		/* secondi fermi in fondo, poi si esce */
+static double end_time = 0;
 
 void LoadCreditList () {
 	CSPList list(MAX_CREDITS);
@@ -75,7 +77,10 @@ void DrawCreditsText (double time_step){
     /* niente loop: ci si ferma quando l'ultima riga e' a meta' schermo */
     if (numCredits > 0) {
 	double fine = h / 2 - 100 + CreditList[numCredits-1].offs;
-	if (y_offset > fine) y_offset = fine;
+	if (y_offset >= fine) {
+	    y_offset = fine;
+	    end_time += time_step;
+	}
     }
 #endif
 
@@ -234,6 +239,7 @@ void CreditsInit () {
 	y_offset = 0;
 	moving = true;
 	fast = false;
+	end_time = 0;
 	bgcol = colBackgr;
 }
 
@@ -249,6 +255,7 @@ void CreditsLoop (double time_step) {
 
 //	DrawBackLogo (-1,  AutoYPos (200), 1.0);
 	DrawCreditsText (time_step);
+	if (end_time >= END_WAIT) Winsys.SetMode (GAME_TYPE_SELECT);
 	if (param.ui_snow) {
 		update_ui_snow (time_step);
 		draw_ui_snow();
